@@ -1,7 +1,1296 @@
 {
- "updated": "2026-12-27T10:48:05+09:00",
+ "updated": "2026-12-28T11:17:52+09:00",
  "count": 600,
  "items": [
+  {
+   "title": "유럽서 의문의 폭발·방화 43건…러시아 배후 공작 의혹",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcUNZU25rWnFiamMwMGJURHpPY0R0ZGFMM1AwRXh4LUtNWEVUN3pGZmFTRXhyVUJQanJqd1hDNTNzMjNqSTNqLVRsZERZTWY5YTBIQWpSZ3JPMmRWSG92YVZ2NHM0TVp2cElZVGhEekhPSGxMdENGTVVhQ2kwMkJaZEZ3Ni1Cd050VU5IekNid3BwQWJkZ1RWME1qTkd5MTNUTzFFN0tnN0l3V3FhZVFIRzZHWER4WUtjMEJjRS1UY2dCeXQ0S2piODBtTUhQTXpFWUJmWEhyT3lpSDJYU3lOd0FPUnBnZWVnTGhMclFvTy00d2lzeUtSLTlIaThnNm10amV0amNFOXdjWXZYYWc?oc=5",
+   "source": "데일리안",
+   "published": "2026-12-28T11:00:00+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "“안전보건공단, 미인증 산업용 보호구 유통 차단한다”",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Obi1FTHFJTjhfOVJBeVE1MldZSXlXWVM4anhMU3JvM0NiTmFEb3VoMWNMZFMyRWdQOXczZEQ1TXQxVmNBc2RQSDV3SWFPeGNTS19fQkRiQ1dwYktfcmhnOWg2bHVlcWhxU0pjMzhVSEFKdw?oc=5",
+   "source": "에너지데일리",
+   "published": "2026-12-28T10:52:46+09:00",
+   "category": "산업보건",
+   "tags": [
+    "산업보건"
+   ],
+   "queries": [
+    "안전보건공단"
+   ]
+  },
+  {
+   "title": "고용노동부, 미인증 보호구 1만 7,239건 판매 차단…관세청과 통관 감시",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ud1hJV2ROU3lBSW9CSkNGWDA5Q0hNaFdOb2Nlc3hUMVFnY2kySUxvbm9WVVN3ZTZYTm1FZF9ZU2xHcFlrekJrdC1BbVAxaFJRTUFB?oc=5",
+   "source": "유스연합",
+   "published": "2026-12-28T10:47:49+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건"
+   ]
+  },
+  {
+   "title": "유안타증권, 안전보건 관리체계 국제표준 인증 획득…산업재해 예방 강화",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wR1FodF8tRS1HeC1lbTVITHYxWUlpYnJ2REU2dHFrV3VsXzBJN09LeXJyZTVnaGFYVGhkWWxvQUJZeXZueGxQd2VlbV95bmg3WUxDSHlUTHJVSDBVeXlYdDhxWGM?oc=5",
+   "source": "매일일보",
+   "published": "2026-12-28T10:38:02+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육",
+    "산업보건"
+   ],
+   "queries": [
+    "산업재해"
+   ]
+  },
+  {
+   "title": "예산군, 4분기 산업안전보건위원회 정기회의",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VWkFoSlVUY0YxTGVIcWs0MzA3YTNBVW5QU2Z6V2VJUkdLTV9rTlRkNDFheWZhbG5jdUZRcGtDcGhDQXRtdDdrVEYwcE9CY0tfanpTOVpta2poYXdZT2FGaXoxRnpFVmc2T1ozX0N5Y9IBc0FVX3lxTE5Dd2QzeHVIVnp5M2wtVmlicVBNV3ZmTDBXR1hDd1Y4QlMtOXRsbk9fSTlHMVR0eWJWbm42bjdnMmV2WW5IRkpSbWI3dVhzejc4VUp6WGMtQW13QUNYRTBOWkVEb0diWjdhVThfVzRXcElTZEU?oc=5",
+   "source": "대전일보",
+   "published": "2026-12-28T10:36:00+09:00",
+   "category": "산업보건",
+   "tags": [
+    "산업보건"
+   ],
+   "queries": [
+    "산업안전보건법"
+   ]
+  },
+  {
+   "title": "산안법 안전인증 미인증품 온라인 유통 차단…2만3850건 적발",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yVlFFX0JfWHIyMkR0Mjg2dEJIT3hxTER1UkdTNkVFenV3dlBDVHU0UGZyLTFJUXE5aG8wVV8xUVdJNmNzN1NfbzM5QW53dm8zSG1ZWGJYS2E0dTR3aXk5R2N2aWJOSlptUGwzU2xlUzk?oc=5",
+   "source": "에너지신문",
+   "published": "2026-12-28T10:25:44+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "고용노동부 안전보건",
+    "안전보건공단"
+   ]
+  },
+  {
+   "title": "제조업 50인 미만 사업장 ‘6+1 핵심 위험요인’ 집중감독",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyNzdjaFFxLVRyVy1zSmpUYm5EV0tnNHhKRnNPYjFuSkJGbE9TVERuS05MLVliRUc0LW9mZDVtd0VudGItTFB2ZDJBa0ExSFB5VWNDOGw5TjNzSnpyMzd2dFpFMW1ZdVFpYk5sWdIBcEFVX3lxTE5mVEUxN1RuZXJCOHEyV3RjNUZ3Nk5DUWJDREJONEU3enM3SVpmcWNTZEloS2ZVUk1qVTBqMUxTay1MTnNjUVU5ZTRFSkw4Q3U0S25MeTFtLTdnUDZFQ1ZxQWRQRGpPckg0QXg2NTlvTHo?oc=5",
+   "source": "전기신문",
+   "published": "2026-12-28T10:15:45+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "끼임 사고 공장"
+   ]
+  },
+  {
+   "title": "김포시, 고위험 사업장 위험성평가 확대…3단계 안전점검 추진",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMmRVNFVBRjBRQUdRTDU2MnQ2RjhVVndwX1lKZ3dHZmd4Yk5sb05JcFA2NVU1Z1VzTTM3ZlpjVDJ2QU81b0I5N25IM1dzc0d0?oc=5",
+   "source": "뉴스미터",
+   "published": "2026-12-28T10:06:26+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "한국마사회, 산업안전보건위원회 개최 및 CEO 주관 합동안전점검 실시",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fdF9tZlhuekRhUzhOZnpmdVNDTXNhMlZ5aTZCd3dZM2tLUTBEYTNOMVNyc0lhMllkSHhPc1Q0a2M2b2hRMWkxdjBaN1Q0NzRyT1VKZUtMOUFQUERiN0xqLWxBekQ4VEt3clJCbVp5ZzF3dw?oc=5",
+   "source": "웹이코노미",
+   "published": "2026-12-28T10:05:54+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육",
+    "법령·정책",
+    "산업보건"
+   ],
+   "queries": [
+    "산업안전보건법"
+   ]
+  },
+  {
+   "title": "김포시, 현장 중심 안전보건관리 강화로 산업재해 예방 총력",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5od09iNU1RQzBwZjFGa2tfWk5YUi1ETk04cVItNjR0MXJtbng3UWtlTVRyQzBMVXhldXdSLUFldUpsZw?oc=5",
+   "source": "김포시민신문",
+   "published": "2026-12-28T09:57:10+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육",
+    "산업보건"
+   ],
+   "queries": [
+    "산업재해"
+   ]
+  },
+  {
+   "title": "노동부, 50인 미만 제조업 불시감독…기계 정비 전 전원 차단 점검",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hc1U2ZThMTmJGSHJxOEl6dEUzSWxLTFZRLVkxOGFqRkdxNURLZk5ET1otbHRlRUJfUEdhRTNtaUczTlBPSU55UmNrbEVMZ1k0MHVCRTR3bw?oc=5",
+   "source": "데일리안",
+   "published": "2026-12-28T09:55:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "근로감독 산업안전",
+    "끼임 사고 공장"
+   ]
+  },
+  {
+   "title": "[정책뉴스] 50인 이상 사업장 위험성평가 미실시 시 최대 1000만원 과태료",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16dFJ1QkF6a24xNEhUMU5LUFd5U29RWVltWFZsTnF1UWIyRHl2cWZkTXNXLXl1dzVGVDU2bFpRM1laRUJBQmxtdUtFZFJlbHlkdFI5R2RzSmtJRlk3dUdtSHQ4NzZTM2RlN3VBN3RTZUV6dw?oc=5",
+   "source": "아웃소싱타임스",
+   "published": "2026-12-28T09:47:05+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "산재 사망사고",
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "【데일리 ESG 정책 브리핑】50인 이상 사업장 위험성평가 과태료 부과·포장재 환경부하 국가표준 제정",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05cnQxYzZEV2tZcUljNndtdEFTaFVaYk9zWG82eEhSRHUxbm1COUpuR1hBZnZTYU1oaVZGUmZoQnBJbmVqc3ZnSDE3Y1BQRnNqUnFrSUxjMF9nMS1lMDlFMkMxNGtjWGo1eEE?oc=5",
+   "source": "임팩트온",
+   "published": "2026-12-28T09:44:36+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "[사회뉴스] \"안전모·안전화 등 온라인 구매시 확인하세요!\" 미인증 의심제품 적발",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80OFk1Nm9nVzBoQ3BCRHkzWGZHem5RLVJUOW9NajItcjJXQVRKdTdGY0pfdFlnMWw2STRpSy1nSXU2YndxeG5RM2F5Nkk0MXR5c2VtUnBpZ1BYaU5IMFpYWjZiQm1iTWdNV2FSaHdPRDZYQQ?oc=5",
+   "source": "아웃소싱타임스",
+   "published": "2026-12-28T09:35:50+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건",
+    "안전보건공단"
+   ]
+  },
+  {
+   "title": "에이치원건설, 천안 공장 신축현장 19m 추락 2명 사망",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YX3NoaXV0OXE2a0c3aFQ0NzIyeUNDZGFDY3p6R1ZYalpkcmd1ODZHYmt1N2xtWGdOR05GSDJvWWREQU1JYll4Z0ZXaUZXd1ZoZUNjNkxuT1Z5ZWh2bFA3QnB5bVpVanPSAWtBVV95cUxOV1FhWEhWcENCVVRCNGV4WTFwelNKUTBNMjNrVjFObEdVc3k0OFpOSEFMWTYydUZpa3VYdnFKc3UxdGlWR21YNG5GajZqZ0xjT28yUHNwUGRwaGFGQnJBRTU2Q2RNejBDT0hhMA?oc=5",
+   "source": "CEO저널",
+   "published": "2026-12-28T09:33:24+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "허윤홍 GS건설 대표, 안산 현장서 60대 덤프기사 사망…작업중지",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQd0VlS0JyUnlOakUwSm82WmdFem9IN1ppWUtyQTB4Skx3bkp5bTVNMVRoaDFzdWZIRDIxVjlkenJfcTdXbWQxRG14WkhZMWRrbncxVm8xNmtWTTc5VmE5MGlfMDVaQdIBa0FVX3lxTE9JT2otTkswNFFrUDNocGxNWHd4bXI3bnFzUjNOakVPMGJfRFA3aFdqMlNIYzNZS1ZpU0tGdVNwT1NYdE1jSEU1TmJPaWJZSUR2SUtwTmFzNXhxZ1ZnSW1hc0t6NDByLUc3NHBV?oc=5",
+   "source": "CEO저널",
+   "published": "2026-12-28T09:32:43+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "중대재해처벌법"
+   ]
+  },
+  {
+   "title": "새해 벽두 소규모 제조업체 정조준…노동부, 6+1 위험요인 집중감독",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42ZWFKLUktRC1DZ0VOanhLRk5kOFdXeTFra3dRdFFXRHlfLW1XSjE5elpMQ29MZUM0cTl4WjFSbzlmZmp3dHhpcVdmNUJhc3VLWWRTYXhOeTEzdw?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-28T09:32:23+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "끼임 사고 공장"
+   ]
+  },
+  {
+   "title": "김포시, 산업재해 예방 강화…2027년 4대 과제 추진",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XZkR4ODNGaWxVd0hyYWZaN05fSEVPaWpBeEwxemZubGx4ZThkSGlCRzlPcy1FMlU5SElraGFtYjNVNGk1M3RnSkFRdDdwS0hVUzFuTlQza1ZoSk9pZXpRQV9VQXFnYXQ2bmhZ?oc=5",
+   "source": "서울뉴스통신",
+   "published": "2026-12-28T09:31:50+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "산업재해"
+   ]
+  },
+  {
+   "title": "유럽에서 발생한 일련의 폭발 사건에서 특이한 공통점이 발견되었다.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52aXJNQmtLLXFFaWZrdEdKVWtWaE1nSTlQMmJHUDdMdzE5d1g5WU1JRUIwYXE4N18tSXF1TVM3SzhhRURwZDlDODgzd3JmSmd6eVZmQWMzNGJzTU9lZVNoZ25ZNlczYmZlQVV2M09WRjVvLVktZ3ZjUy1OdkswbWc?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-28T09:29:15+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "노동부, '노동자 2명 사망' 평택 파운드리더블유 압수수색",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rLW1LSDJ0alAyV2Z1dkZlMVJlQ2N2Wl9kQTY0N3NYN01lRnVCRXBQeFpiNzJGNko2VkYyWllkMHhnRDllVUozclZBMVl5c1ZPWmNqbHhqZ01CWG9Eckw3ZjdUVEUzN3NkWVI1bExuRENBdGNG?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-28T09:20:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "중대재해처벌법"
+   ]
+  },
+  {
+   "title": "[정책브리핑] 50인 이상 사업장, 내년부터 위험성평가 과태료 부과",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96a21MLXJGR29FQUVzano2R21BaHRpVVZadXQ2cG13clNXSXFQQzhoNWVUSXdyVzZNN1pNOWxQd0ZBbG9Ud2dkay1iVWJJYVdsdVV1bW9meUxCTnc2RHlyN003TkZxX24teXY4VQ?oc=5",
+   "source": "ESG경제",
+   "published": "2026-12-28T09:11:38+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "[송년특집-2026 재난 리뷰] 대형화재와 붕괴 사고…안전불감증이 부른 참사",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZOU1GYVcxUVBLUXVpdFN2cG1zWVhzOHllcWIyWEVqSkhKSk9UbkVkWUJmY0FWaUpWenQ5M2JPMEdNS0dOS0FubnBfRFl0dUF2YVlSOGFuSFhZSXF3WHc?oc=5",
+   "source": "한국재난안전뉴스",
+   "published": "2026-12-28T09:01:38+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "김포시, 산업재해 예방 강화...2027년 현장 안전관리 4대 과제 추진",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjcVNGUlpYUW1PNlBkZHA0YXpyRW94UTJLbDIxTTg4blBBcFhFeWZ6REF0REhnclhodFBpN00yaVZYVXdHLVJubEJGZVJiYXpxVFN1Z0g1NGRfVVFxSl9XT0RJVFRqTUU?oc=5",
+   "source": "경인신문",
+   "published": "2026-12-28T09:00:41+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "산업재해"
+   ]
+  },
+  {
+   "title": "제조공장 사고사망자 77%가 50인 미만…새해 집중감독 실시",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RZDdHQWFFNmJLZGMtSGw4Y2NYbk0zTWNuWXhZMWJWemE3d3k4UWc0MFJXU0VvOEhJS2o0UXc4NGN3SEt2eWRzdGJua3BSUVh5UFN5d1FOdGo3U0ZQSUFnetIBeEFVX3lxTE14SWZRdDlwV045dGJ4eHAzMDh4TEtBbG5Nb2FBZ0MwUEtNSXJvSjdNQW00QVRUejRwNnZnQnNta2x2cTBmaW9qX0ZuWm1ZWG1jTU5SNUNydksxVDNzaHJyM29IMWJoeVBWSFg5VkVVc2VYTlBjOGg1Sw?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-28T09:00:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "법령·정책"
+   ],
+   "queries": [
+    "끼임 사고 공장",
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "정부, 새해 영세 제조업 위험요인 집중감독…산재 감소세 이어간다",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnNIOFhXLWtNVlVQbDBsSl9YbzFFdnJOWTdTTk5iLUZhNExJcEo1S19wcEk1RDJsM3hmQ3c1aVZrNXN5T2RuZl83SEFEWlp5cXQwVllmZ001VzAyUXBIdm5wY0dfR0psTmNPSzd5Mjc3ZEV3d1M4SHRhSGpScjg5Wk13?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-28T08:36:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "산재 사망사고"
+   ]
+  },
+  {
+   "title": "[연재] 산업현장 안전에 미래 달렸다 – 프레스 점검 중 금형 사이에 끼임",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43NzRuLUhPODF3UFdBYUFIQnVKVDNDYU03UGlKTWktTy1VNXRWTHZOZFFhMDc0bzRyZ0Q1T3hLbUFZY18zQlQxM3F0Q3FxajZrazRtemNZMzBqWXZNX2RmUktKT1Nkb3Rvb3c?oc=5",
+   "source": "철강금속신문",
+   "published": "2026-12-28T08:08:52+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "법령·정책"
+   ],
+   "queries": [
+    "안전보건공단"
+   ]
+  },
+  {
+   "title": "산재 사망 3명 땐…기업 과징금, 영업이익 최대 5%",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lUXlaTlZnUjkyTVgtNktOTkZkSUZjZ1FiM1dTUkJjNzNFSE9aSnhkTHplS2Zjb2luTkRCMUtCNEV4bWowZVByWGlGS3dDNHY0NjF3TlNCSS10NVVXem5fTjM0QmxfUHNNVlE?oc=5",
+   "source": "컨슈머타임스",
+   "published": "2026-12-28T08:04:41+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "[기자수첩] 안전에 '4조5천억' 약속한 HD현대…현장에서의 안전위반 '798건'",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ROGhyWk9DNnUtXzllX2dCNnQ1emh0cVFkVnhxd3NvYi1pNDBhWDdubzlJUHRPZ21DdUxuanRzS1hJMkJOeUdVSmlXMnJMbW1rWWs5YkhXN2loVEN1Qm1nTmtB?oc=5",
+   "source": "청년일보",
+   "published": "2026-12-28T08:00:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건"
+   ]
+  },
+  {
+   "title": "화성 산업안전지킴이, 현장 중심 산업재해 예방 성과 빛났다",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GUnNCMW5TSEozRW4zMlRXWVl5RkpDX0xhN2sxOEpHd2N2VDQ3ajJhOUMtRnREM0VacG0tZjdQdlB1WWc5WlRQME9UR2xmd0Y2UTh3ak9XSlE2eVRyaHhCVWxkVGZndnNqNzNfdm5SWdIBckFVX3lxTE90T2hGRENsSXhRSVJqbXlrSnFvUDJ2Q1dTYzBoMFNfOXFnTVJVMXlsYUF6OVNSLTZJc1dmWVpKQk03R01OTzNjLWtwdzZkbjRfR2Y3cUZpcVNWWFFQdWNkT2JLOFZEbG55WmxXd2xwbFBkZw?oc=5",
+   "source": "팝콘뉴스",
+   "published": "2026-12-28T07:34:44+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "산업재해"
+   ]
+  },
+  {
+   "title": "반도체 검사공장 건설 중 계단 분리돼 노동자 2명 추락사",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HQlhySU5MOUdBQUl6QUp6SUFiMUtTR3kybjZ1QVpxSDM4MkJrcFV0OTJVZi16NkN4Ri10TTJaOU1FbG83X3hkV2lZcElZQWM2d095UmVLNlJpdTNuQ0hGRzFVclpoTkdTa1MwV0tZV3JncGVnelRYYS04bEo5OWM?oc=5",
+   "source": "프레시안",
+   "published": "2026-12-28T07:03:54+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "범죄와 참사로 얼룩진 한 해… 사회 안전망 곳곳 ‘허점’",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zOVY3dXp6bmEyNDh0cjhicEhNSmJQaGNwa3JQSFREeU1NcEhwTkthSHVMVkpYTDFnTjBEdUlEOWxrQTJfSWtPbWgtdW1xbGNsRFhtcFUzYXVrZWo1d2FIM25ka3FSSlhQZ1E?oc=5",
+   "source": "천지일보",
+   "published": "2026-12-28T07:00:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "2026년 노동연보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Mdk03dS16UDdjYjJQVG14SUxqVVFlWTZZRVlRNjN3clNxUFpoREJaZVlQWUJfU2JVQlVHS1hBbFpHUXRtWWJlTFJsbVRoMVpZTktfNi1vb0h1dUwyN2NmNnh3RkpkbmotdTJWdWJuYU8?oc=5",
+   "source": "매일노동뉴스",
+   "published": "2026-12-28T06:30:03+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "근로감독 산업안전"
+   ]
+  },
+  {
+   "title": "SK그룹, 14개월 새 4명 사망…하닉은 산업보건법 위반 119건 적발",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83QW9NamcxN2JLUFVUQmVuS2xyUVA0OWh0RHlmRkdJcW9UWGJxX282ZXJyOU92VXFnUFBTcU9rQU5tN2h6dGEwYzhiVnVsWnhJSDBBWUJabXZJYndaMVFqRkxLbmt3MEtDR2dYdXN6MWN1ejVpbEI2QkhwdU5maEXSAXNBVV95cUxOQUE2OGpvR2Y0Rml3ck5BLTlrcjNESHY0c0R1ak9EcEk2QnFmMGVMbUF5MHVqTGdhSXY2SENQcjR3Zng4X01zVDVXQkp2UVg5V3JLV2NlSHhjaGNtaFd1WFdIbVJ1cDE5MUZfV3pENGRjem1n?oc=5",
+   "source": "땅집고",
+   "published": "2026-12-28T06:00:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "법령·정책",
+    "산업보건"
+   ],
+   "queries": [
+    "산업안전보건법"
+   ]
+  },
+  {
+   "title": "(37) 2027년 노동법 변화의 핵심",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tV1VVUnctTlB3cnA4bHlUd3lXQ05JQ3A4QVBlSHJYb21SZVZ2YVV3TGpCdUhScFhsQnlnci1qQmpJdFZpNDJ6VzlId1JaZ3lTdlN0WEJPSEZ0S2M0NlJSaC1qYWxTRkpGSHA0QQ?oc=5",
+   "source": "기계설비신문",
+   "published": "2026-12-28T05:30:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "내년부터 50인 이상 사업장 위험성평가 안 하면 과태료",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RT1NoNmNYSWpXaG0yZTdOdnhCd1RTaGI4RlZ5YS1UR1NyblNpdW1XVnJGWURRUFNCamtjWHZzYWxlbUxKcDJJX3d1SWR4NTJEQjdzMkFDQ1NTdWgzOUJsUWJad3ZvYms2YlE?oc=5",
+   "source": "경북도민일보",
+   "published": "2026-12-28T04:31:43+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "고용노동부 안전보건",
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "천안 노동자 2명 추락사…고용노동부 작업중지",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiaGdyUlBhUzBicm5KQmx4Tm5vRm9aNWwybm92UDVKNHgtUVBBTVVha09MSXp0WVBXcWZqWHhleTNJMEhDWC1LSG5zRQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-28T02:04:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "Lac Thuy는 풀뿌리 차원에서 화재와 폭발을 사전에 예방합니다.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNck9ocS1JNHlnQ3lVN2VoV0NNS1RjdFBMcTEtd000TC1zNUVRUkpjcjBfalQxZnJvUUM2SDlocWZvNFFQTWZzVHdIWmRWVktLRDM3LVFGRDUya3J6N1YxSlg5ZE95ZWlHV003OFNscHVGRkVJdUdJbDZqaw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-28T00:20:03+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학",
+    "예방·교육"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "근로감독 강화, 기업이 사전에 점검해야 할 사항은",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ekp4Sm10VGJvdVE0d0RuOUlKYzNXOXRvYWRzd1pHWDA3YVRIWjRzUi01b2NqQmZYVUxmX0daZE9CUjJobFNoeUhSeXFvNjY5bVBDRWFqWTh3TjBOc0xPVVQwTXBuYm1odFp6YU9Gb1U5UQ?oc=5",
+   "source": "여행신문",
+   "published": "2026-12-28T00:05:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "근로감독 산업안전"
+   ]
+  },
+  {
+   "title": "(심층취재) 툭하면 사망사고…천안 시민은 불안하다!",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vOFBoUG5pc0EtMVc4bnBvZGR4MzRtQUhMR2RtOVp1a0lIQ2VrTkRhaHNuQlNsUklHRVpnU3VIa1BBM1ZQRDZQU0g1LUd1cThadXE1SzlhZ2hEdk8tdlFuVUtmQ0hwc0ZnRTNV?oc=5",
+   "source": "충청메트로",
+   "published": "2026-12-27T23:53:33+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "주연창 특별시의원, 전남광주통합특별시 중대재해 예방 및 관리 조례안 대표발의 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WZ3plMVhmc0N6Y002MmQ5MjhSQ2trSERkNG5jRmE1YjRHZ3Z4Y2J4WGIwdW1pQjBfalBpY3ZJMW1vY0pya0tBRWhKTQ?oc=5",
+   "source": "더코리아",
+   "published": "2026-12-27T23:46:49+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
+   "title": "내년부터 위험성평가 위반때 '최대 1000만원' 과태료",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xQVpuQkVkc2pLVnJKRG1FSHhVTW5yblcwU25JMERraWlTRVFZQ0tMMjN2amJKUXFaYTRRVko2SENrNElTeU1JV2tBdU5NaE1ad1d1ZU9yWEU2VjMzUUo2U3ZKUjVOSVdTYzY2RUdyc9IBc0FVX3lxTFBTOUcwUjBPRGhWXy1SdnhiTERxYXZtY2toUEVtYkNma1I2RXA4MFF1aTRBSWtyazZ5SVBLU0xXbjU3WVExY2JGT0FFMkROa1JYb0pkeFVnNE1udVU4OUN6QmtQbXFWdEUxRHBqam9uY1Z3M2M?oc=5",
+   "source": "세이프타임즈",
+   "published": "2026-12-27T23:25:44+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "시민이 안전한 인천! 하반기 중대시민재해 예방 교육 실시 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pZzNLR3RQWXI2LWpsLTlsZzdzeDhjVkpfeVlHSlhJa3IwLXhBNC01djNNWWFKcnB2aFZ6anU3Z2h1NWs3WGNiS2xmUQ?oc=5",
+   "source": "더코리아",
+   "published": "2026-12-27T22:45:34+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
+   "title": "정부는 안전사고 강조하지만 현장 먹히나...천안서 2명 추락사",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JeXJTY2NHZGc3Sm9HYnRRT2k2X1hNYmxRX3Y3NGxkNWxCVHprZE96ODVaeEZSZFJRdlVDYW0xdWl4bDJpVkl3ZjFrMDRuWjZYb2NZbnFiR0psVzFMYkNua0ZZV3lQakY2ckhJTQ?oc=5",
+   "source": "이세종경제",
+   "published": "2026-12-27T22:24:37+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "[오늘(27일)의 사건·사고] 천안 반도체공장 계단 설치하다 2명 추락사.. 폭설에 제주·전북 사고 속출",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByOW1Ea3FHVnA1WUI3VHRzRjNEZmZtWGthc0FpOGgxRFFZeFJJdUxWdjZ2UVJVLUg1RDlXVjRvMnBzZWl5QnZ2NE51ZDl4aUIyS0tRcU4xT0pNdkp6ckE?oc=5",
+   "source": "한국재난안전뉴스",
+   "published": "2026-12-27T21:53:17+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "안산시, 중대재해 예방 노사민정 공동선언",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rSFJORk5VczRHM1ZRTlJFbWYzUGh6YnBsby01N3JZM1JPMS1nZzRDLVdiRmh2TmEzUW5jb1VmdDZvYW1UR2FOa0F1U3pCODlYWl9HTHRyelNSVV9RUmlhX252Q1JFbzA4N1ZES0VR?oc=5",
+   "source": "뉴스타운",
+   "published": "2026-12-27T21:09:43+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
+   "title": "새해부터 위험성평가 안 하면 과태료…최대 1000만 원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdlpqRE80OU0zeUhxRXRqSUZUR1dzS2hyV213LUZrb1JRclRpQVItTk5MODMtNDE1aXMycGsyYXlmZ2Rud0ZURGFGRWEtZGowelRmWThWWXRxQ3lDYzJGVTY1YmhXM2dqYUlFcA?oc=5",
+   "source": "머니앤로",
+   "published": "2026-12-27T21:05:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "천안 에이치원건설 시송 현장 노동자 2명 사망 중대재해 발생",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1UmljbHVjdGdxQ3VzUFB4eHFvTGNVQkZ4SUltQXdXQW9jQ3J4M3VFZzkwN01Ta3B2bkprSFNKR2ttZTBZUUJ6ZG9ldzRIaktxNlRyUW5uRnpiZw?oc=5",
+   "source": "브릿지경제",
+   "published": "2026-12-27T20:56:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "산업재해",
+    "중대재해",
+    "중대재해처벌법"
+   ]
+  },
+  {
+   "title": "네팔 수력발전소행 헬기 추락…탑승자 4명 전원 사망",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RRi1pV0V6YWRjdkVSVzhyZGI3dVNEb2FORGlVZTQwNXZJZ3FnUTVlc0VFa21sYjlVaEhkZ0p6S082NXQ4amIzRFBoOA?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-27T20:31:37+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "노동자 2명 추락해 사망…\"임시 계단 고정 안돼 무너져\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYkJTeVRYUTAza0hRX1ZjYml2bGJueXJJdGZYUmM1eFE2aTdfVE9iTDNyOVBJamJQWE1PUjBDSnlUX1pfckY5LWJ5NFlvcDRqSlY1cS1sUk9PRnlXdEhiLTZ2NjkwXzlhZHfSAWZBVV95cUxQQ1IwLTVWeERraFRYVEJZODY0QkNBX20xSi1WYmNIUHR2bkE1X1h5TFJha2hRUGpFQ2pHRHdZbDc1Z2t0THJDLXdyRlJsQS16QldiN1hrbXFrQzFacWZmYXI5YmhpakE?oc=5",
+   "source": "SBS 뉴스",
+   "published": "2026-12-27T20:26:05+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "중대재해처벌법"
+   ]
+  },
+  {
+   "title": "노동부, 2026 중대재해 사고백서 발간…공사 일정·하도급 위험 분석",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nMkVkZVNoVGJpS2RXSy1ncEd1bnFWSE8tWE5HRmk4cGsydnhzV3lRakNNazIyS1JLdEZtd3NLUFA4bmRtN0I2OERlc1pta1BfSHRTVnRkUXhFWWkxVGJSZF9oNjNtdlBrN1E?oc=5",
+   "source": "이즈보험",
+   "published": "2026-12-27T20:12:29+09:00",
+   "category": "건설안전",
+   "tags": [
+    "건설안전"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
+   "title": "온라인 안전인증 표시 점검…산업용 보호구 등 판매 페이지 1만7239건 차단",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NdFFsbk1sWlMzMkVtUFl4V3JJR0k4Y3IxTmF6RXgzeVNyQ2Jva3U3NkNmd0JnNlRmN3cwVm51dWhDT3laQzBQb3ZOa2F4Nm81NVNaVzUySDFVM3N4XzhWNjR0LVpFcFJETlE?oc=5",
+   "source": "이즈보험",
+   "published": "2026-12-27T20:02:34+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "고용노동부 안전보건"
+   ]
+  },
+  {
+   "title": "50인 이상 사업장 위험성평가 위반, 내년 1월부터 과태료…건설업은 50억 원 이상",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCNHRhX1NzZnRoX3hpYXhzN0JwZE1QYTVzYm8ydHBLTVFLOHgwU2pxM1l0cnJNLTZSQkNBc0s3a0xfN0Qxd0VRRVRaUDhieXNHekp0VDNQU3JnS2NpQm52WHIyS19DU2VZWVE?oc=5",
+   "source": "이즈보험",
+   "published": "2026-12-27T20:02:32+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책",
+    "건설안전"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "네팔 산악지대서 헬기 추락…수력발전소 공사장 직원등 4명 사망",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WMV85UVE5Q3QzeFRpRjEwRmlsLWhXdmw5VEtPY0xfeDVEU3ZrSjkwMnNDVFE0aWZReFFGRVdDak1aYTFrMWFRZEkxdHlMR3RZdWdNdWZNN1ltdEHSAWBBVV95cUxPajhGVjZGalNUdjk1TmtJMzJMNjYyU2lHU2haTGlnR1ZWM3FGOFpHVFVoQ2plXzNJeF9XeW5TMGNac3NpazVMcnhZT05yWUs4ajZiYUVoYzB0SG9PX1ppTnM?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-27T20:02:14+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "50인 이상 사업장 위험성평가, 내년 첫 석 달 집중 점검",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KM0YxdHl4NWdRelBOelJOeXprOUo4MUJLWTRzRGI1X3Y5WWc4OUFSVko0S2lwVGljNlg1ekVERXNmMkxRNmJTYm9heURvNDhzaE9ORVFlUFQtQXowNXY3UDFnRGNCd0E2YmNQeXl3?oc=5",
+   "source": "간호사신문",
+   "published": "2026-12-27T19:02:04+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "천안 공장 신축현장서 계단 구조물 붕괴…19m 추락 노동자 2명 사망",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xdHhkSkFFdGQ4cUxtMTVNdXZxeDcybFhUekoxWGRfM2FLSmM3OFlXNWdtLXdrVFh0MENMM3RPelJsUnJhSXpEeFJUNmFmbW1YZkFyU0NB?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-27T18:57:22+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "예산, 사업장별 맞춤형 안전관리로 산업재해 예방",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JVUZFSU5GVVMxTS1oM1JaczM5R3lGdmdXRnR2aTFRZ3Nwa3JhS3loUDBhNXVTLUtxT1JrZU1fSUZUZWxHZVo0VU9sZTIxSGhVSWpULUhKTlROUHlWS3RyOEkyZVpTYjNoTTlR0gFvQVVfeXFMT29LTlREVF9PNHdidmtHOXVUbmdQQ1IzeWpqZ0tzU1JUeGotWURFb0FNeUNWNWg2LU5Bc1RDenNadmRKbG5rWXVfbEUwaGdVWnVLNzVtbHY2SjktYzZ4YmNadDdfOXNodVF4ZEZ6Rkpn?oc=5",
+   "source": "서울일보",
+   "published": "2026-12-27T18:19:25+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "산업안전보건법",
+    "산업재해"
+   ]
+  },
+  {
+   "title": "안전모·안전화 등 미인증 보호구 2만3,850건 시정·판매 차단…온라인 유통 차단 나선다",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZOVVEQkdmeWtUM1o4ZG02RVktXzNhXzFfd29JY2g2SEQ5b1RjRi13Y2w5NHJJaHBEZVNfTnpkR2pMMUdSVWFvUERB?oc=5",
+   "source": "뉴스N연합",
+   "published": "2026-12-27T17:46:24+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건"
+   ]
+  },
+  {
+   "title": "온라인서 파는 안전모·안전화, 인증받았나…1만7239건 판매 차단",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBueXVHN0szeDQ1dFEyakdlb0tIT2t2RlV2bWt3WU9TR3FCMjBDVnQ5bFkxSS1XQ215OUlYR3BOZGlrNXpQcE5Mc3RyZkFWbEZDeGZNNXZn?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-27T17:21:38+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건"
+   ]
+  },
+  {
+   "title": "고용노동부, 이제는 사업장 안전을 위해위험성평가를 반드시 실시해야 합니다.",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LRlJIR0lWRmgtOFVvV2toVzk0X3djaHlZdXllV1FBdXQ0UW43ejJfUmF5dExiMDBNVk8yMkw1RzAwLWx1MklkTlFxOGRnX25FdVZFQmFKQnhIYll3a3VWMjJvdlJUSmZfZ1FZOdIBb0FVX3lxTE1YZ0MwYTN5dGJVZHJVX0oxcjdRaXFITHVGYU5oN2pMM2Q4bnBtVUxkLTR2LTNaekU3TWdvNVdJMDJrSUlMNFJHYVpqM2lYUTFNSnNmaXBxR3dITmxEWF9peEF1aC1WYzVGZVQwaHNhSQ?oc=5",
+   "source": "글로컬저널",
+   "published": "2026-12-27T17:17:57+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건",
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "고용노동부, 이제는 사업장 안전을 위해위험성평가를 반드시 실시해야 합니다.:중수청일보",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zVWJQN0NJRUI3ZWxQSVIzdmpfd2s2U01uT25MUWxQaXRTN29QVlF3RE9yUDhUYkNvS3pZMkRBY3RCeGtQMlk40gFkQVVfeXFMTmhzOG8xMV9xU01IakxWaExEZFkyUVE2RjE0c2hDajBfcENPanZkY2R3U0YxYm54eVRCenUxM1FNcWVHbHFPS2o0YVVBZUFRMTQtd1lwcEtqaF93MGVETDh0ZWtlbg?oc=5",
+   "source": "중수청일보",
+   "published": "2026-12-27T17:17:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건"
+   ]
+  },
+  {
+   "title": "고용노동부, 산안법 보호구 등 미인증품 유통 차단",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUDJTZGpnai10N1pVRmxFM0VzNW8zQWRySDVlSVpvM3RDZHhJamZlOU5zeWJIT2NOZEU0NnBSME5YVzFJS3NST1BfS202c3FtekFmaklka1BsTmpfTjFwanBjWUF1QV9LMDFPZ9IBb0FVX3lxTE5OTlQycy05YWtYVm5UQUxlSm1tNlVSZ0JmcS05aWRXWDhCX09CYVNlTUJOR3ZiY1pZdUEtZ2dkeUVBYXZtTFhtaTdQQ3M5VEJXUlhmSDBDZkNXdHVReS1QRDhvd3VLRUxEN05nelRvYw?oc=5",
+   "source": "글로컬저널",
+   "published": "2026-12-27T17:16:56+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "고용노동부 안전보건",
+    "산업안전보건법"
+   ]
+  },
+  {
+   "title": "사무직만 50명인 회사도…위험성평가 안 하면 과태료 최대 1000만원",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uZlJVZjB5amlEdkpoMWtzcHJueTJ4UUdYRGN5MTE3ZGhMZ1Mzc3NRN0wxa25Fb1RFUGtmQ25LRGFyXzA1TXAzNnowQjZReTFzbGR6UG1R?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-27T17:16:23+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "새해부터 사업장 위험성평가 미실시 과태료...울산 산업 현장 대응 필요",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtZ1BkUkJWdlFpd080LW5JbzhBSVZrUU5mdUdhR3RTU1VWYmVHdGRJZG8xZVJpOXJkSjBFaEVQRlpBVzFXcnpNdEgwSjZ0VHFseUJlMVhTU0RUZ290U1hNWmlqdlpvZjZKOGfSAW5BVV95cUxQc1Rwdm1URkZTLW9YcThITnJyaTVvQ2FwdGdUN0VWT0JObHM2bS1nOTg3Ym5NZTEtU2xLWThnUVktWXplNndxRVNqSHl4cWJXc05mSWFqYkhfNndkR2NZOXY5RzN2M0tYRW9OYjdIQQ?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "published": "2026-12-27T16:48:33+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "한국마사회, 산업안전보건위원회 개최… ESS 설비 합동안전점검",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41cWpzUFVJeG5sSEU2YXNYMkM5Mkg5NXBsbFowZE1HRXNsSWFydlVzZjRmX1pRTnYxX2VhZ0ZvVDZYellNTFExUkxvVFFMS3lJb2hwenFIVHkzNmpTdkxvWTc0dC10MTZrM3hDekNDVlHSAXRBVV95cUxOUGh4Y1NiVzc0U1FwZ2tyU0tWZU5IcnlzZldjcnJ0NTdneFVnV0gtZXVHVmxkTzlnLXRMSzBLLVlCNVU3R0V1YzNVVFlob19Pd2RLVDlzbEhlVmgtY2ZiM2hCMGg0THZ1QlhVRmFVck5oeXVHQg?oc=5",
+   "source": "포인트데일리",
+   "published": "2026-12-27T16:45:05+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책",
+    "산업보건"
+   ],
+   "queries": [
+    "산업안전보건법"
+   ]
+  },
+  {
+   "title": "‘노동자 2명 사망’ 평택 파운드리더블유 본사 등 압수수색",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcWp1UXI1dmtZQUVvdkUwYkJnS092V3QtaEJjVVhTWVZYUlliY0RHbXRpLVFCYm1UZ2R0ZmRsNDBqMjhFVTNORl9KRDFET3RvTE85dnctd2NBdw?oc=5",
+   "source": "헤럴드경제 미주판",
+   "published": "2026-12-27T16:35:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "중대재해처벌법"
+   ]
+  },
+  {
+   "title": "\"위험성평가 안 하면 바로 과태료인가\"…50인 이상 1월 1일 시행·3월 31일까지 특별지도",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PcE9iTFp3bGtJM0t0NWl2SGZyNGc4R2hnUHFpYjVQT3VHUnM5RFh2eGZPR1F4alJJQVMyaGtaWmxMMmhVcHR1TU5n?oc=5",
+   "source": "뉴스N연합",
+   "published": "2026-12-27T16:20:50+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "내년부터 50인 이상 사업장 위험성평가 안 하면 과태료 최대 1000만원",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiejVUT1NKM1hRYWJqZVRxaHM3RkVYTmxQZEZtdFdMNWVFSTRLSF9XcnNwVnBkak5PR0dwaWRrYkcxaTJXOFRUcXU1UUV0MWhxVTFoQnJtOGpHdEw0a2xiVkNLWXBYYmhYX2FWaTNRNA?oc=5",
+   "source": "경북일보",
+   "published": "2026-12-27T16:06:48+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "천안 반도체 공사장서 노동자 2명 추락사.. 또 드러난 건설현장 안전 공백 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wZ09HVmZob0EwTzhWX2dPN09VYXNJZmQyZlBCM3RUbDlwa0JxMk5FS2NxaFFWdjFqNHJrLW9DbGdyUk1VTDMyY1drSmlMM0hOSzg0VmZYYjJNY29jN0JwWmpmOUdUY1U?oc=5",
+   "source": "지데일리",
+   "published": "2026-12-27T16:04:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "고용노동부, 2027년부터 50인 이상 사업장 '위험성평가' 의무화…미이행 시 과태료 부과",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6anp0LUVRU3lNbThBS0I4N2t3QjNRQVFtV0RDN3BQQXN5emNFZjlRU1hjVXZ3S0FJcVZqVkdDM3V4VDVUNThUTzZxaHJFMkFzSUpCdGZraklBc0s5?oc=5",
+   "source": "피디언뉴스",
+   "published": "2026-12-27T16:03:06+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "고용노동부 안전보건",
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "고창지역자활센터, 중대재해 예방 안전보건 교육",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WNTB6YmpreTd6Tm1UY1ozZ1c4amdqR0UxSTc4MGUwLS1iZmFlMUtQUFpvbU9pLUdoNWdHX2cwaVktM0NoWUxKNEEyS3R5cDAydXh5WEJVT3I5SzVTc1R2UkxVOTk?oc=5",
+   "source": "중도일보",
+   "published": "2026-12-27T15:55:35+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육",
+    "산업보건"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
+   "title": "연말 기간 중 화재 및 폭발 위험이 있으니 주의하시기 바랍니다.",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QbkYzQmRPTFZtTnFnenYzeUNOV3VZUDAzcTRld0tQRGlIclFDQXdJUkkzTFRUQ1hJYUFYNERCNWtSSDBtbHZLSjZ3VndPQzFoS1pobm5UWW8ydVg5MDc2MGZjbmpkXzVXWGY5MDgyRWw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-27T15:50:37+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "고용노동부, 50인 이상 사업장 위험성평가 위반에 최대 1000만원 과태료",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFVZRFFlSkxFQkctNHpBd1ZuRExVdlpIZjJXckdJLUxES0djSlhGRV9hUERpNFBMWGJwaHl1QVd3U19TU3c1bTNzWmIzUmU1RVNSMEhTNnpkSkZZUmIzZFNDb0VsSkxVUWJIcVo2VDNkaGZQbUpmV2RoZnJ6THBQN0RDLXE0NDRBZm9KdldmbTQtZHM0Sk0ya1drdw?oc=5",
+   "source": "Traders Union",
+   "published": "2026-12-27T15:41:37+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "유럽 러시아 연계 의심 폭발·방화, 새벽에 집중",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wUGJqTjc0a2ZXMWgzNUp1ZjZ6YWFkRmFHeUJKbFFMa3U2RTFfTi1wZHlDV3Z1RDRLZDVlVlV3Um0zc0RaMjFwWTN3QQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-27T15:20:34+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "설 연휴에도 산업재해 현장으로…조인선 YK 변호사가 말하는 '안전경영' [인터뷰]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzNGVEV2VMa1h3Ri1meWpJOGVqbkY3dTdHMlluWjdLMG53cE4tbV9qcHowVnBPWHVNd3Zsd056cFpiZWM3NDZCdUZtNnZyZ3BMcWZ2bGd2MjFRZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-27T15:19:58+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "산업재해",
+    "중대재해"
+   ]
+  },
+  {
+   "title": "유럽서 러시아 연계 의심 폭발·방화 절반 이상 새벽에 집중",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zanc4WDh0elNydEt6c2VBeUtoOXlWTGhfbVJYSWk0bkxBaWlOX1hDaXRHLWszQmYtRHR4cmVOU3BRb1I4OTNlSjQ4U2g3V1J1U0FsX0NHZzE3akU?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-27T14:54:48+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "2027년 1월 1일부터 50인 이상 사업장 위험성평가 위반 시 과태료 부과",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5od1pSbzdfcHdpdXgyd1JMWmFWTGplRVBqZHZ0RVAxdExLQ2dfckJZeDVlbDJ3UlBRc0JadHh2VGdBeDFlajRUZ1QzT1ZQdEZwdnJBMVVVaTU4WXFLWDc0Zm1WX0xOeFU?oc=5",
+   "source": "기계신문",
+   "published": "2026-12-27T14:29:34+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "이제는 사업장 안전을 위해위험성평가를 반드시 실시해야 합니다.",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbFNBV2l3S3F1a0JkSlZkempiMlhCVmRXamV1T3RCRjNlRmdzWXdwVWxKNndiS0NlbVptU3VyRXM5RmMwOEY3RUlnOF9IS0lsTzU2NlE3RGZZU1dPeUQ4NDlB?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-27T14:02:16+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "예산군, 산업재해 예방 위한 안전보건 대책 점검",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5eXlmUmNWbHJXa0o1djZaSUcxdzBDVVdDZmNRYXZnMnc5eU5ZQ29zQXQ2NWRULTNiZHluZmFmX21FUHhxOFMzTy1jZE5HY3VEY0RYQ2pfYU5iX2IyRmU1QTRPc29YUy1YOUZRemVB?oc=5",
+   "source": "전국매일신문",
+   "published": "2026-12-27T13:53:31+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육",
+    "법령·정책",
+    "산업보건"
+   ],
+   "queries": [
+    "산업안전보건법",
+    "산업재해"
+   ]
+  },
+  {
+   "title": "위험성평가 안 하면 과태료 최대 1000만원…2028년 모든 사업장 확대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMnVOZ1dZclpKWHhITzNxWUlCUklaTzFqcFNHYU9hVERqV2d1RTE2aF9CWGdXUmU3d09STFBYWDZtNlpIWVVLVEJuWWtheGowbHlGNzZfY0R1bFYzZF9Cd1ZNOHVVcFlCaUFCNGk0SnQ?oc=5",
+   "source": "비즈중앙",
+   "published": "2026-12-27T13:51:35+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가",
+    "중대재해"
+   ]
+  },
+  {
+   "title": "안전모·안전화마저 ‘안전 사각지대’…미인증 의심 온라인 판매 2만3850건 적발",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIV1Vjc1VYTXhucEJXbDZhRi1oaGNORl9WckFkTEpIWkxCRTlfeERIc1QwTlMwWHNNUjc4Yk53TE9HS0ZGNlR2bEVUc1hJRWNjejVsM29TdHZNQXRTeFpGWHpUWDZkMEtFeG8yalM5TWk?oc=5",
+   "source": "비즈중앙",
+   "published": "2026-12-27T13:44:16+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건",
+    "안전보건공단"
+   ]
+  },
+  {
+   "title": "위험성평가 안하면 과태료 최대 1천만원…사무직만 있어도 예외 없어",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qSzd1NjY2cHpyS3FtZlVHYXAxMkpmeVAxc0RLTEkwREluU1BFM3ZWWVVnWE1nUlRRVTFoR1QxY2NvYS05aGF4UFRSS2Q2cnJLWmxEMHVFQm7SAVhBVV95cUxPaks3dTY2NnB6cktxbWZVR2FwMTJKZnlQMXNES0xJMERJblNQRTN2VllVZ1hNZ1JUUVUxaEdUMWNjb2EtOWhheFBUUktkNnJyS1psRDB1RUJu?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-27T13:39:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "“위험성 평가 의무화” 내년부터 과태료 문다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53MFIxbUt2YmFueHVlakpZTXp1VU1TaW8zNGpwelEydFhlRGNyQUNEd25uWUtwYS12alBhZVBUMTM5bDRYTDJNUlFNS1ZiM1lZT0czSU5MRkRSTnFXaDZLLWV5WEVJbHZDVDhqaw?oc=5",
+   "source": "한경매거진",
+   "published": "2026-12-27T13:30:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "[기고] 중대재해처벌법, 서류가 아니라 작동하는 체계로 대응해야 한다",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mZ0ZzNGRoQkdtVG9samZzdmttbVdHMnhFN0FUcXNtbjVYTUNPRy0wWnVpQ0R0Unc4UUFuNG5KWVNHZUlOZERLeDUyUEIyYkwzc2RTU1lYbHRIaFgzdnRtQ0xEN2RxRGNxYl9leDE1UQ?oc=5",
+   "source": "중부일보",
+   "published": "2026-12-27T13:21:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "중대재해",
+    "중대재해처벌법"
+   ]
+  },
+  {
+   "title": "새해부터 50인 이상 사업장 위험성평가 안 하면 최대 1000만원 과태료",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMDBtdWVpWE1SdVlSSkpTakJpQmtkSlUtZVBTN28wZEt3N0h3RGRzVkhXUVBzWWRVS3c5c0VJNGNyN0tUTEtkMWJ3aGxCVk5udlRjRW9CRnd4U3Bmb2VyVg?oc=5",
+   "source": "메트로신문",
+   "published": "2026-12-27T12:57:09+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "내년부터 50인 이상 사업장 위험성평가 위반 과태료",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEdGR3VmlVRnpKNzdzUDZFbzNuLXp4TS1tTTVEdVFXSjVGVk1FdXZJdDl6dFptNFZWRks0LTBPa2p1RzNHQkVJcmRITQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-27T12:15:12+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "50인 이상 사업장 위험성평가 의무 위반 시 과태료…내년 1월 시행",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CNkxib0xPY1NWOWlTRTJ6LVFEdW91cmNPRHJ1cG1SVzFDQlZHdXI1OHhlMmFqUklGbEVkMmpYUkVVc3FWT1VzWVFPeXdhOVFwbkJ2MjlRVFZXa3pzcWJYd1AtVGtlRldMeC1rdtIBcEFVX3lxTE5YbHlxdGFtZGVZaTNiaUl5ZDVfZXA5UDRSdGxsdmFaQ1lvM1lwanhWenA0VDJteU1Oc0xPaDNjWHNQdzA0NTdqRURBMnFxVWVVU1lnSXlZVENFOUF4Z1g4eFNYT3RaQkFiZzRsUHZUcTU?oc=5",
+   "source": "전기신문",
+   "published": "2026-12-27T12:02:08+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "안전모·안전화 등 미인증·불량품 2만3천850건 시정·차단",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZkpPNl9lRnBVX2hHc0hiOFhFNU45RDBwVlM4SnRMZUZNTVVNQUVoX2dQbGZzdzEwUmdGR0d6WUJWZDZ4Z0VmZHNySHc5V3JlOTNLZWpNbHFRRHPSAWBBVV95cUxPT1B4emRsTmJHY2x1VWxZV20tUkFSQmRwUWNVMjFoZVR3c0Q1SkVQZWtiT1hWOFI4aWszY1BYWlFKQlVoN0Z6VFlnQ1hINnItSGU2Zm5GajJac0p3OWtJRFo?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-27T12:00:05+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건",
+    "산업안전보건법"
+   ]
+  },
+  {
+   "title": "위험성평가 안하면 과태료 최대 1천만원…내년 50인 이상부터",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43NnZnMTBVSUw1OW4xTkdMS3RqLUdMS21odG55TzdZRmRuWEkxRnViZEZ3SG5HMEUxUDEybF9TV3ZoUkNlNkJRb25mMElLNDY2X1JIUjZZMGhVUTjSAWBBVV95cUxOWDFycGJxc3dnMV9BM1h3YnZhWFZGYUJOS0xyWEVfNEJUTGRMcE9jRloyV2ZfbGlVT1dBVjRPRkZCUlBLb0tZOWtoWnBEUE5FMHRHeVBOcmhUNkNGbWYtU1M?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-27T12:00:05+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "'안전 미인증' 안전모·안전화 등 2.4만건 적발…1.7만건 판매 차단",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tdklPclI2YU5UdFhSZy1id0lJYkd4UUZweXRlS0ZGRTdBMXg1SjJVRnB4QXIwM0MwemVTNGp4bXI1V09KNGphS3NUY0VtLUV4dzc5Y05fdHU1ellRSUpHcdIBeEFVX3lxTE9JUVZhSXBTc2h6amlFV0NtMkhDc0w0THBjMnV1SkpXMGZUM1lnU1M2elZhYUMyNWgzWHc0cnpZcE9QWE84Ukg3Ni1YY0hMUHluQVJXNWRHd2FlUDgwdl8tYWstdktIa3hmZXFRNnpNM0UwWmg3QzJncQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "고용노동부 안전보건",
+    "산업안전보건법",
+    "안전보건공단"
+   ]
+  },
+  {
+   "title": "안전보건공단, 미인증 안전모·안전화 유통 차단…온라인 감시망 확대",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UMlZVaU1oQkpLUUhBcVFPNER2V0V1RWxBajdiSzhfWEoyaVFyWE9LVEJKN1pTdmJmaVhaRkhZWXRsamV4WXRRZW5MYUN3UXJ0TlIzOQ?oc=5",
+   "source": "데일리안",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "산업보건",
+   "tags": [
+    "산업보건"
+   ],
+   "queries": [
+    "고용노동부 안전보건",
+    "산업안전보건법",
+    "안전보건공단"
+   ]
+  },
+  {
+   "title": "50인 이상 사업장 위험성평가 의무 위반 시 최대 1000만원 과태료",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHSVk4YWhqOFU5d3doSnMxcVNiVGlsVF9INXF2RUt6NkUtQjlqTnVYbW1oTk0zdnd2N3lmRTRWM1lIdUV5TFhRTnpibXkzUQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "내년부터 50인 이상 위험성평가 의무화…과태로 최대 1000만원",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QXzhERWhoamI3VDd6Wmdfd2lxRE1HaEFKUzRicnh3cHRHNUVGRUdRblBzbWdSNkw3NkNFbHZfNFg3cXJGZlNKQXh5aGRZWXJtYTB5VjNpWVFzUkZqYllCNNIBeEFVX3lxTE0ycHRQOGNKU1l3V1IwLWwwdHdzSGZWYkFjN285bEhkWWVfSTlwY3FYdWxvdGw0XzVaV0FMRURMUmFsdTNiWmdxc2xvdHFLQ2lpMkRJb1FDdXhBT0F3akZER3JtOWFKaHdPR3lnVnM2cWVlT24wR0l5aA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "위험성평가 미실시 사업장 최대 1000만원 과태료",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03ejJucnlVbEMyR3d6dWRBT3I4LWZZbzdTVmY0Mk9yeGU4TERYVDJxdFVRV3V4cHFvcUlWaFdrV19nb3JfNHZkdzFfU0VDR2I5MlhPNTVpWVREZV93emhGc01rVS10aWtDNlpTbkRn?oc=5",
+   "source": "아시아투데이",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "새해부터 위험성평가 안 한 50인 이상 사업장 과태료…최대 1000만원",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ySWpHY1lYbEhtdW5JTnNDelRXUlJHdDVDdGRmZlhTQnNXaDFrM1pLSDktVVVsZVFORy1nWGFBTkRNMFZmV0w5LVNOX2lCTFVZVkNHbVVkdHcxYl8tZW13ZE9YOUgxRHZsLW1J0gFwQVVfeXFMTmlMUEVrRXRGMi1tZDU5ZW9sczg3VnRoXzdIWWxvcEdiV1MtdmlXTkY5X09tUlptbEV5dWNQdHhfYnVDTlEybDJiMGNwZVJaZmItU2xTVE15VUY5ZkRta1l2cFQ2WXhKdFF2dUc5Mk1Qcg?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "새해부터 50인 이상 사업장 위험성평가 의무화…최대 1000만원 과태료",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlQzQwY0p5b3h2UGtQQ2JTX2RnSmpnYXAyVGpad2V2QndqYkxIbHhOc1hjcGRLeU5qU2pmVTh0WHVWdTdYaTlxLUlsdzNCLWxqUlB5Q3JQVzA0UWRRSXN6ai04SQ?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "새해부터 위험성평가 의무화⋯위반시 과태료 최대 1000만원",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hQW5zUzlIV3dUbWNldmtDTlByd09sZ2tEV2lRMWQwQkgxODdZU3dEdTdQLWgybGZzbWFlNGxjTjJHU0UtamFSVzZXRm1GUkd0QkNscw?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-27T12:00:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "고용부 \"내년부터 50인 이상 사업장, 위험성평가 안 하면 과태료\"",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkLW5pbE5ESHBhTjFaazlaNC1hUV95TXAyNjNueW45VlRuaVRETDUyU3dlMG5pRWJpSDNDdVNjOVYtQQ?oc=5",
+   "source": "브레이크뉴스",
+   "published": "2026-12-27T11:06:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "고용노동부, 4년 차 중대재해 사고백서 발간…판례 분석·원하청 우수사례 수록",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UU2M1UHQtU0lhNzduY1Z2WC1jLUNZSndtNHpYN0ludldTb25wYWJ5MHNMRERWemVCOC1pMllMc2lrLW0zRnU1ZGZn?oc=5",
+   "source": "뉴스N연합",
+   "published": "2026-12-27T10:54:47+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "중대재해",
+    "중대재해처벌법"
+   ]
+  },
   {
    "title": "안산시 노사민정, 중대재해 예방 위한 공동선언문 채택",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxbS1Hcl9sYXFBcVN4UFQyTnk2cEJRaHFXaFpsaWFCalNJTXl5WFlaejE1d1NjRXZWOWp4dTlOVWxFZTZXZkxrLW1weUFmbmpJa3lwU2tmQ1pzZmhWTHU2YUlzc24wZFpwaFYxRFFJTEM?oc=5",
@@ -13,6 +1302,36 @@
    ],
    "queries": [
     "중대재해"
+   ]
+  },
+  {
+   "title": "[심층] 산업안전보건법 시행령 입법예고, 위험성평가 반기·디지털 의무화 비용 격차 해부",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50YmdIR0djQ1BzVzhNUUxaaDd1bHVvaHZzNmVXTlA3ZnVqeEdVVWhZdkJzX2UtRF85QzZFY2lZX3ljNUc4MDdiQUdhLXBUQlhLQm1FYmZyN05YRHdR?oc=5",
+   "source": "피디언뉴스",
+   "published": "2026-12-27T08:17:24+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책",
+    "산업보건"
+   ],
+   "queries": [
+    "산업안전보건법",
+    "산재 사망사고",
+    "위험성평가"
+   ]
+  },
+  {
+   "title": "GS건설 안산 주상복합 공사장서 사망사고…경찰 수사 착수",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LSFIzRzR0VlRHR0VjcG1GbGpRbllsNlF5emxoQmZ6TW1XWHloelhTb2tCaUVvNHlvc0dZSEdyUU44M2tu?oc=5",
+   "source": "한국공공정책신문",
+   "published": "2026-12-27T06:00:59+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "중대재해처벌법"
    ]
   },
   {
@@ -37,6 +1356,65 @@
    "tags": [],
    "queries": [
     "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "06화 아프고 나서야 알게 된 것들, 산업재해 청년의 기록",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ZU9Ebk4tQ2VneEJzUlVhSG1vbUpJU3N5b1BkbEx1NDd1Tk9ZbjJJdFlsdWR6cnFjaHJjRWF6bUxXS29aTTE2ZFRsU2xjTmZQb0dn?oc=5",
+   "source": "브런치",
+   "published": "2026-12-27T04:39:38+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "산업재해"
+   ]
+  },
+  {
+   "title": "04화 드디어 산업재해를 인정받았습니다",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xZEk1R0RRU0l3MEJydDEzS2hYVGhpTEd4MWlYWk5xU3Z4SThlcXFMTW9hVHFRR1dtOXBFSFdwZkhiZHRsS3hsZGVlWGNKMVNWRVVZ?oc=5",
+   "source": "브런치",
+   "published": "2026-12-27T04:00:06+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "산업재해"
+   ]
+  },
+  {
+   "title": "한화오션 거제조선소서 40대 노동자 추락 사망…작업장 안전관리 또 도마 위",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kYy04d3ZVdW9EU3ZjRDVXYmdDNVVtekxhbkJpMkl0cUxQejdhR2dKTEpTSm9IelYtbVdBa2w2YzFsaGw5cjB3ZHlJVjFmZ3hObU1ndkNvT09oeWJSRWpPcTRHaw?oc=5",
+   "source": "데일리환경",
+   "published": "2026-12-26T22:26:59+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "호치민시의 한 직물 창고에서 맹렬한 화재가 발생했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yZldxeGlMS3poWHR3MEc5azNkLUdSb0hpNjNHemFqQThQLUt5R2N0WV9RTWdwU2tmZ0RORVBVcVJHWjRDVnIxcWM1N2RPNjllMl9YaGpmZW4xc21aU3pOZlZCbw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-26T20:15:28+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "05화 드디어 산업재해 보상금이 지급되었습니다",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHY2I5SGN6ZVc0dFlnaWhXcjk1eDF6Q2xybW9fS0loSWhvRDBXQ19YOENkZmhyWTJ3eXpidnozSjBQekYyTFh4WXdoQTIyVTVaWjZB?oc=5",
+   "source": "브런치",
+   "published": "2026-12-26T19:00:30+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "산업재해"
    ]
   },
   {
@@ -91,6 +1469,19 @@
    "queries": [
     "안전보건공단",
     "위험성평가"
+   ]
+  },
+  {
+   "title": "노동부, 신규화학물질 65종 유해·위험성 공표…안전조치 통보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vMlBvSnJPcFBZVnNZcUhpZ250eUt2M2ZLWm5WUktPWWdPWWtlZXhRS19faFMweThhd3dKYk12czY3NkRrRlVhTFQ3WUJENnJUd2VuTlRNVDRYOVXSAWBBVV95cUxNaHRvRjhBZDFYUlhta2h4bFVzSXczZG12dFpwWkFONXhwUWRCVjV6N1hBNmtTUVVNTjA5cGRSQlVLUzNSdXpkZVBiVkk0QmVKWkp6eUdLNG1KZDMxZjMwVFA?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-26T11:04:00+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "고용노동부 안전보건"
    ]
   },
   {
@@ -457,6 +1848,7 @@
     "건설안전"
    ],
    "queries": [
+    "중대재해",
     "추락 사고 건설현장"
    ]
   },
@@ -536,6 +1928,20 @@
    ]
   },
   {
+   "title": "GS건설, 안산성포지구 주상복합 현장서 중대재해 발생…사망자 1명",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TaFZXdkgtbE1xMDd4TG85WE5STVhYY3lHUlMtcEdkaHN3NHAtZjJGMFhGMmxWMXhNTlp6ODR0bkk1QnNDWFJFYUpKLXZNd092Vy11WWNuRVpPclMtRXJoWWk4V0N3N252dWM0UnRlTXhWSnRhYVhrRTQwNA?oc=5",
+   "source": "디지털투데이",
+   "published": "2026-12-24T19:11:02+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
    "title": "성탄 전날의 비극...안산서 60대 트럭 기사, 자재에 깔려 사망",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zRkUydlhLR3paeHRBNmZpMlJNODVIbmJBeFozNWw4clRtVldpRlhXZldfUWx5TG9ERldqY1cwUGxsWm5XVUVxeUZqU09xR1VFNDk1V00xSGZRV3M?oc=5",
    "source": "경기일보",
@@ -546,6 +1952,34 @@
    ],
    "queries": [
     "추락 사고 건설현장"
+   ]
+  },
+  {
+   "title": "[공시] GS건설, 안산 성포지구 현장서 중대재해로 1명 사망",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YZlk5b0EzRDBRQUFIcFRwczBtZFFvQi1VWWE1VUJocnhlZzBRcDU3WEItQjRUV295NUNOdkE3ZlU4c29lNVBxMldBZEtOOUFabk93R1F4UW9fQ3RPUHpGa2E3UG12SXVIVmpSbm9STXZRM2NEUzI1T0dB?oc=5",
+   "source": "빅데이터뉴스",
+   "published": "2026-12-24T18:52:09+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "건설안전"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
+   "title": "박동취안 면: 풀뿌리 차원에서 화재 예방 및 진압 \"방패\" 구축.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmwtMjF4bEdvY25JTHRxU0R3VmtJX1paMU8xM1laaTVjRldYVXlvZ0c1NTNyNzF2QkNWN3B4ODVtNXJqd2ExWnR0MGNpV0tNNDBNa2taM1hHTkt3WmpiZzQ3bHBRbjF4ZzgzRGFlVmFTTEY2ZWxKWXFYdnJWMFd0eGN1Y0J1WFdtc0VuZlRR?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-24T18:44:58+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학",
+    "예방·교육"
+   ],
+   "queries": [
+    "폭발 화재 공장"
    ]
   },
   {
@@ -642,6 +2076,17 @@
    ]
   },
   {
+   "title": "노동자 죽고 쓰러지는 여수산단…“경영책임자 엄벌하라”",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxWUIteEZBZWNuWlVQZkdyX2RzbHg1M0xvVFVabkNnVDNnTXRndkpkcDRieDlLSmk3aGtCb0d5a1BXb3RvZHlhUWZMRTBZTjhkdW9NZlFaSy1kSkpkQnNQbGpHbkZKZw?oc=5",
+   "source": "뉴스탑전남",
+   "published": "2026-12-24T17:00:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "근로감독 산업안전"
+   ]
+  },
+  {
    "title": "부산항만공사 안전보건 상생협력 2년 연속 '우수기업'",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jSG1pLVV4Mzgwa0F2eHRMd2R2SzRBZlp4cmxscVJpS0xLblNzdXhZZ3kzZGRWMEtpV0R0aU44YVFodjJQZk43OHM5clBQMDdhVURBa1BXMzUyUW80amR1SU1uSzEtUTZzVGfSAW9BVV95cUxPLXl3QUU5a28zX1k4OVp2bXdFbWplM1ZUUTBsdllXWDVZOGtzV0hrWTMyeGFtU1pfU3kydHkxTkJIMzVoQTVxVThudjRTdmFQRnhHZU9SQk1fMmtkcXZkeExveWpDVnU3dDExNGFNRFU?oc=5",
    "source": "머니투데이",
@@ -725,6 +2170,19 @@
    ]
   },
   {
+   "title": "\"중대 위험요소 98.6% 시정\" 발표 12시간 만에…중국 화학공장 또 폭발",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmbk02RHRaczdqZWxEU2VNLWxSTnRlQUNGMThEaXlRLXFqRy11alVmR3BxUnZGMFlMQVJXZlBEdVg4M0JtUlBDYmd6ZThzNkFuREE?oc=5",
+   "source": "JTBC",
+   "published": "2026-12-24T15:44:23+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
    "title": "현대건설, 에코델타시티 사고 6개월 만에 중대재해 판정…안전관리 책임 도마",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ROGdOQmowS1lGNDJMNi1makg5MmZKYjVqTVYteFlKLTh3RnN0MWw0b3BaNWFnWlBXblNVZEZYYkJXYkM5YmpkaEU0UFRETjIxcDB6b3dRVmNGSC1acVNLenh4M29WaGxjZHIxeTNR?oc=5",
    "source": "이지경제",
@@ -788,6 +2246,7 @@
     "산업보건"
    ],
    "queries": [
+    "산업안전보건법",
     "위험성평가"
    ]
   },
@@ -1251,6 +2710,17 @@
    ]
   },
   {
+   "title": "고위험 사업장 안전관리자 전담 기준 300명→200명으로 강화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Hd1h0Q1gtMEVvdlZWdXEzcktnNVAtTmFldDJyLXdyTjBibXY1S05KSTh6NDBEM051azZlQy00VDdqQVN6WGRLcWtRaTVBVEIxQVY2aU5jQldvR1A1cmFtUkZiWkQ0cHdadXJuOA?oc=5",
+   "source": "기계설비신문",
+   "published": "2026-12-24T09:52:17+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "산업안전보건법"
+   ]
+  },
+  {
    "title": "[초점] 고위험 업종 200명부터 안전관리 전담 추진…풍력 작업·화재 대피 기준도 강화",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DdkdsUDVRb0RRT3hfdmdfUm5PNmZqV252QzFSZUlLOTZaRmNNSjBQMHc3WTViN3RIaVFrWWMyd000MjhWNnhEbGlvbFM3b2Q1VWFMVFJQVURQNGVSNzFIVDRhZUp3QzdnanF1dUNCTVg1Zw?oc=5",
    "source": "에너지데일리",
@@ -1496,6 +2966,31 @@
    ]
   },
   {
+   "title": "이란 혁명수비대 \"호르무즈서 유조선 4척 기뢰 충돌 폭발\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PcTRkUnhJbjhGNVUxSkJDTS1idGNjemQ4RHdleXRZNnhrOXJqOW15MldzOVY5bW9ydjM4VXJsTGNIc1VjV0pxYmRfTGEyRHVhLUxGcFhzdGJybEXSAWBBVV95cUxPZjZGb01WajJmMldsWThfWE0wV0ZKdERKb3pmdnRBRXV1UzVIWFRHYXQwVUpvUnlkOEEtT1MwMjctTkVGRlpDRjlnYmlmaGoxMWpydWs1QlZIckEtaW85bFM?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-24T02:43:57+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
+   "title": "국민 안전 대한민국 구현 `안전일터 포상금` 고위·중대 위반 신고 500만 원 내년 전폭 시행",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fMmtOYkpDc1N1VE5LY1JRRUpUeGVqb3dtVVk0b0pOSTRkN1o3MTVLZlJzRFZUN0loYWNjYnVtV0J0ak00VU1QSg?oc=5",
+   "source": "국민뉴스",
+   "published": "2026-12-24T00:03:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "산업안전보건법",
+    "중대재해"
+   ]
+  },
+  {
    "title": "‘회장 갑질’ 논란 DL이앤씨, 이번엔 하청노동자 추락사 압수수색",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTmNTVUVBN2FYY3UtTnVRWTdZX2pfb1Vwd0pYWDloZVQ3WWcxenk2N1M0ODAya3FtQ1dYOVVaNU95OVo2UGtaaXV2NTJYM2U0Y0E4bWt0VGNxYmJNUW1paDBkSFhjTHN1SXc?oc=5",
    "source": "OBC 뉴스",
@@ -1614,6 +3109,19 @@
    ]
   },
   {
+   "title": "[이슈&논란] SK하이닉스 용인 현장, 8일 만에 또 승강기 사고…SK에코플랜트 시공 현장 안전관리 '도마 위'",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96UV9GY0tWMEdKXzUyQXh1aXMwYlppU01rSHdyZVRFNDBRNm0xSDM3emIxWElVZmZvb1RIbTk1Qnc0MXZFeWRpeERUTGhRaERibTF6OFpsa2xYT0JvYVloRQ?oc=5",
+   "source": "뉴스스페이스",
+   "published": "2026-12-23T20:07:03+09:00",
+   "category": "건설안전",
+   "tags": [
+    "건설안전"
+   ],
+   "queries": [
+    "끼임 사고 공장"
+   ]
+  },
+  {
    "title": "SK쉴더스, 협력사 안전관리 체계 개선···위험성평가 지원 확대",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yMURLQnNyY3RDWDNkWWNhNzBpX1kxN3hHZzZsSVdweEpKSzN4cmM1T2dKblNhLUVSMnN3RGEtZXJTX2NxaktYWFlMSDR4R19Eb1hNV1RSa1AtVHo0MVMwTjZhN1ozenFrRko5TGxzYm3SAXRBVV95cUxQOXVEWkU5R19Nenc0aFJlbWdvUllRLUx2c21ib3lJeWp6NlRmSTVaTkplWGNFS3FoU0hlN2d6d2ZHX080QkFxekVWM1NLT0k1azlkajhCRG5GTmNsdkphdFVxZENqcVVxdkpwZ2lhVHo3TWVkSg?oc=5",
    "source": "이뉴스투데이",
@@ -1658,6 +3166,19 @@
    "tags": [],
    "queries": [
     "산업재해"
+   ]
+  },
+  {
+   "title": "\"서방 정보당국, 세르비아 폭약공장 폭발은 러시아 총정찰국이 배후인 드론 공격\"",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kdURWZGdodVJZMnFWdk5YbHZ2czdKRG5uQXFXQlR1ZHYtVm85Y2NsTkJmS21nSUk2UzhNdi1CR1dlZkIxbl9kYW15NlBtMk9ud2hNUDIwMVlQZFRZ?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-23T19:07:00+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
    ]
   },
   {
@@ -2673,6 +4194,19 @@
    ]
   },
   {
+   "title": "\"러시아 정보기관 드론, 세르비아 폭약공장 폭발 유발 정황\"",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UYzJvMG9xdVViejMxMFRjSGd4OEZ2Y2pYZHVtc3NHVGI5aWRyQWlTUFBjV2hjUU1LbTZaWFN1VGhYYWZPdGw2UjJ1bzUzNUtURUJr?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-23T10:50:52+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
    "title": "[단독] 노동자 숨져도 벌금 300만 원…6년 뒤 또 사망사고",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGY3hzNVA1YVBpTkdFbXhUcENFMnd4R3M5dWtaMVVRbjZFUWo1YjFtQzNQQzVRZW14Sml5S1JteU9xQmd6NVdHUkFKNEVzTnpUMHpF?oc=5",
    "source": "제주노컷",
@@ -2893,6 +4427,7 @@
     "예방·교육"
    ],
    "queries": [
+    "산업재해",
     "산재 사망사고",
     "추락 사고 건설현장"
    ]
@@ -3325,6 +4860,32 @@
    ]
   },
   {
+   "title": "SK 자회사 SK시그넷 영광공장서 근로자 사망…중대재해 공시",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0RUlYU0I0Tm9YUzA4dUxIN09UNXpIa3VhY1g4Q3ZOUzk0LVFBQkVlLTh3a25VRGtCNzJ1NEp3THNiWmZRRkxNNHNrdjVmU0tQb2NnODBMTEplV3I0c0NKV2VtSl9vdEZTcFpGRzR3?oc=5",
+   "source": "이슈밸리",
+   "published": "2026-12-22T17:00:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
+   "title": "빈훙시는 불법 건축물, 공장, 창고 철거 작업을 진행하고 있습니다.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXdYVDkwdk1TY2VkZjI3MFpJZ0hNVXBWemQwMkN4MkhzRl85VWV2Y2pUUks4d3RsNlZyWlpCamVSNFRsT2ZPZlNLYVV1SzFjTUZHTDBsbXVXX2E3UkFCa1J0WkZIb0VHOFVqd2hUdHNwMlBuVTlDSUVIclgzVjhGbHFCeC1VTnlfQlFrZGZSdWl4OUQtSGc?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-22T17:00:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
    "title": "대구시, 산업안전보건위원회 회의 개최… 현장 위험요인 사전 개선 방안 논의",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uOHFyZ21adGlscmJUSmdXZWI4M1RjTUpVWDkwY0Q1YXhfeEJtdlMwbDNjZ1l0OENmaXdYZk9Tel94czRqblpsZjhCSXdNSHhlZmdfT29qU0hTZUh5?oc=5",
    "source": "누리일보",
@@ -3372,6 +4933,21 @@
    "tags": [],
    "queries": [
     "위험성평가"
+   ]
+  },
+  {
+   "title": "충남 아산 공장서 집진기 분진 폭발 추정 불…3명 중상",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VRTFmX09ULXoybVk1eXIwQklPYXFpdjFCVmRieC03SVA2NkgyNFA3U0h4SjBlaXFvc2lxZlRnSzVkUm9vQmFBQ2ZaamJZalRPZkpzSUYwQ1ctVDFRa1FtQUVoMXhJQ1ZwVGp1XzlR?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-22T16:25:25+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해",
+    "화재·폭발·화학",
+    "산업보건"
+   ],
+   "queries": [
+    "폭발 화재 공장"
    ]
   },
   {
@@ -3507,6 +5083,19 @@
    ]
   },
   {
+   "title": "강릉시 토목·도시계획직 공무원 대상 중대재해 예방 교육 실시",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPazI3UnEyenlhQnlMbGdzMUNkSlVxZkljZTRHYjA3bER4RjhUMWpyaTRqa2lNTWMtT0dKYjNnMGtub0pPX3pmMFNteWxnQTFDWTlBVFVxZVM5R2xvNTJJTGZheGJBNmdTXzhaMkwwV0UtbDJEZnhHTlJDeElTbjVhMzgxcGJhazF5alNfc3QtWnZUclNZZTd1eg?oc=5",
+   "source": "미디어투데이",
+   "published": "2026-12-22T15:24:00+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
    "title": "전재식의 한신공영, 대표 직접 동절기 특별 안전점검…중대재해 예방 총력",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLLWpLR254elBKTUFsTUJjbXRnbEVsX1c2Sm85ZFJRdGpCdFRYREZRRHYzeEkxNHZ4RTc3Z25qRDY2LURWY1BTeUpacWhDSWlMQlFMc3BGS2FfM2dVSDlxbUN5T1ZGT0Rm?oc=5",
    "source": "팍스경제TV",
@@ -3612,7 +5201,8 @@
     "법령·정책"
    ],
    "queries": [
-    "근로감독 산업안전"
+    "근로감독 산업안전",
+    "끼임 사고 공장"
    ]
   },
   {
@@ -3638,6 +5228,19 @@
    ],
    "queries": [
     "산업안전보건법"
+   ]
+  },
+  {
+   "title": "전남경총, ‘지중해 사업’ 성과 포럼…중대재해 예방 50건 공유",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2SlhmUTlfOEs2N0IyTl9Wbk9Tb1ItcEg0R2ZHc0NNVE5YQ1J3RmhOaUNOLVhvekZhSENhdWplenlqUm5qYUNDVVFFbWYtUmkxY0ZPODdiLWN5T19ZWEwtMkJUOC1qaDVUR2pJMNIBcEFVX3lxTFBCZUdUcTRxLXozd0xfZkt5TmxjUnFwYXhZMDhfT09jV2hCdzNIUHVYLURYeXVTSWhzRXlzRERDUWFLc3NUTkdnZ0lFSnlpaEsyQTZLdmlNa2d2ejdQbTZQb1cxV0NvRFN0TENpV28yZnA?oc=5",
+   "source": "남도일보",
+   "published": "2026-12-22T14:30:00+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "중대재해"
    ]
   },
   {
@@ -3773,6 +5376,20 @@
    ],
    "queries": [
     "고용노동부 안전보건"
+   ]
+  },
+  {
+   "title": "한신공영, 동절기 건설현장 안전점검⋯6년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRjg5WllnSHp1bThBcHZ6MkZIS3loSU9YRlpqQjdPNHJuZDZ4dWRFbm9sQlZWb1FnX0E3SzFuX2Z1ZHlLTGc2c1o1Ul8yMUctUkdHNA?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-22T13:30:00+09:00",
+   "category": "법령·정책",
+   "tags": [
+    "법령·정책",
+    "건설안전"
+   ],
+   "queries": [
+    "중대재해"
    ]
   },
   {
@@ -4062,6 +5679,19 @@
    ]
   },
   {
+   "title": "SK시그넷 영광공장 사망사고…노동부, 사고 이튿날 구두 신고 확인",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yVE9FUkwtbXNLa0hDV3IySjEwLUFEby1zSWYtWUcwYmVBZzRmc1NDY1V2WnAzOVMwMVBRb21XbzNHYnZPWF9CRGRQbjZVSV9BWUpSa09XdXRhMnFMTWNJdkVDZDZTb0NFd0w2b2RWeE4?oc=5",
+   "source": "비즈중앙",
+   "published": "2026-12-22T11:06:39+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
    "title": "경찰·노동부, ‘새만금수목원 사망 사고’ 원·하청 압수수색",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZT0ZWbWRKSE5QeW5NTWZVbWNCTzlvMkdFRXVfNlRjelJ4NzBaTzdST0Z3ME03TDlqd0FIY2oxTVdmaG5rUEhTcWIxT015RFp1STREeWJWcHJJWGc?oc=5",
    "source": "KBS 뉴스",
@@ -4320,6 +5950,17 @@
    ]
   },
   {
+   "title": "진도 앞바다 모자 익사 사고…해경, 인근 리조트 안전관리자 수사",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaem1NVGo2Wm1MNzNlN0NydV84a1EzTl9nY1BhRkMzUVFOSDllZDRSaXJRaUhZWkVfTVFxV1M4X1hkbURRSkYyZDZGaDhIS0NpUkRXZVkxbnZrRkVqTGg0?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-22T10:15:32+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "중대재해처벌법"
+   ]
+  },
+  {
    "title": "'중대재해 위험' 신고하면 5만∼500만원 준다…내년 1월 시행",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRThmMzZQd2EyVnlqSzZoNVdCeF9qa1pXNzVCNEZPb0VOdjJqNVEtZmhyRHhwUGx1NkRjeF9pTlFvM2E1c19ZTXVIMWR2N3BHeFQzdmxuTG5leS0xNlE?oc=5",
    "source": "한국재난안전뉴스",
@@ -4499,6 +6140,19 @@
    ]
   },
   {
+   "title": "화성특례시, 고용노동부 주관 ‘2026년 산재예방 지방정부 우수사례’ 평가 대상 수상",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GblpCTWp6MTJ4OXZpZFc1bWsteF93S1hyYm8wVU50aU1RS2FuRjFZTWJWRGpFT2k4cjZIdktWeEg3dm01UEVTMW5kM0pHa0t3MGd3VkpRUWdNcVFJSlhJNXZsODRXMDE1M29jUQ?oc=5",
+   "source": "저널25방송",
+   "published": "2026-12-22T09:39:29+09:00",
+   "category": "예방·교육",
+   "tags": [
+    "예방·교육"
+   ],
+   "queries": [
+    "고용노동부 안전보건"
+   ]
+  },
+  {
    "title": "익사 사고 난 진도 해변…리조트 안전관리 책임 따진다",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4YTkwbGswekhUSWEtUWJzZ01pQzhTVjZDN2VRMjVUNzRRTVBwYUIzWFNLSW84cEV0RDJFZm9UcUJiSWpxY2EtQllxUQ?oc=5",
    "source": "재경일보",
@@ -4507,6 +6161,17 @@
    "tags": [],
    "queries": [
     "중대재해처벌법"
+   ]
+  },
+  {
+   "title": "위존, 생성형 AI로 석유화학 현장 위험성평가 검토 완료",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11cGZ0VkFqSXRiSXBiR3NpTnJDbVZMRkFOeW9nR2JzWHI1SEdraUF5N3hqam03U1NEMmhxQkE3WHl2MjBpMzVPRm5wVXl1WjBOcFB3R3ZaWGVESHU5TFktTjJla3BSZXlB?oc=5",
+   "source": "테크월드",
+   "published": "2026-12-22T09:30:00+09:00",
+   "category": "일반",
+   "tags": [],
+   "queries": [
+    "위험성평가"
    ]
   },
   {
@@ -4966,6 +6631,20 @@
    ]
   },
   {
+   "title": "EU, 세르비아 폭약 공장 폭발 사건 현장 조사 위해 검사·전문가 급파… 미·영도 수사 지원키로",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFZYaERXOUFIUmNDeVRKLVZxVkV5S1ZLMDlvZm95SVZVck9yeGpDOVBNaGVYeFViX3BzLWNwVklISHMwVURWY3hPWHlSMUZzbUJWbkVFdVEyWGVC?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-21T21:10:00+09:00",
+   "category": "화재·폭발·화학",
+   "tags": [
+    "화재·폭발·화학",
+    "예방·교육"
+   ],
+   "queries": [
+    "폭발 화재 공장"
+   ]
+  },
+  {
    "title": "새만금 공사장서 하청 70대 바다 추락사, 한파 집중점검 열흘 동안 일터에서 6명 숨졌다",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpX2pGZmI1c01BQ1pocXRqTm1Ud1pHb2xfLWRBRVVUTS1PamYxdEpCZGtWNFE2aHVKRC1LZExLNVlEX3JYOG14eUx1TWRRZGhpR3l3QlJIanMyclNNNzhQbjd6TVpHeXB2b25n0gFvQVVfeXFMUDdtNjBLMkpwbDVYUzJPaXl4YWM3SnRSeVc1WURrNTZBTXp0UTVZTVUxUS1QMjlwY0hvNElxMVFHeWFTd210LWEyMHFDRHhxVGQ3UjkzLV9JMWVVV1lPMjluVG12NXZ6M2o1YmJIRlJV?oc=5",
    "source": "서울일보",
@@ -5334,6 +7013,19 @@
    ]
   },
   {
+   "title": "롯데에너지머티리얼즈, 종속회사 중대재해 사망자 1명서 0명으로 정정…혐의없음 내사종결",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sVXVkbGRLSzZONVRfamE2NUdaZ0RkMHRDTUItdjQzNGxZcUhCZFZ1R0xXdXdWbGZGYlRUY3g2akNBSlQ0bFRpLXdhNnBHUUJfOUNxSGdzMldfNkRnc21GT0gzck1UNlFDTW9kdA?oc=5",
+   "source": "파이낸스투데이",
+   "published": "2026-12-21T17:57:23+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "중대재해"
+   ]
+  },
+  {
    "title": "일성건설 양주 군부대 공사장 노동자 추락 사망",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DQTUzM1JISHpMaTBDMm04c0FzeEF6RE0yYWUzSTU3d2lNVnVEZHJBTDdtU1diTkJOWEpXT2tIczJ5MG5xY3RNdF9NVTVNSFZ5Q3dPSXFCMVN2TEFxV0RHRk41X3I?oc=5",
    "source": "포쓰저널",
@@ -5467,6 +7159,19 @@
    ],
    "queries": [
     "끼임 사고 공장"
+   ]
+  },
+  {
+   "title": "지게차 전도·강관 낙하로 같은 날 사망사고…하역 전 지지 상태 확인해야",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rVW96a2x5cFNqeGJoTldvYUZhRDBvLXJZU2VpdDFxNHNHNlJWT0hTcmdlaEJFakNLY1dDUHBLOWVxVEVmVC1ZWHNvZDBpcDBSbWg3MmRNOGY1OTBxSS1kOG5BYkJtTTZVYnFCdEZBWQ?oc=5",
+   "source": "세이프티퍼스트닷뉴스",
+   "published": "2026-12-21T17:00:00+09:00",
+   "category": "사고·재해",
+   "tags": [
+    "사고·재해"
+   ],
+   "queries": [
+    "고용노동부 안전보건"
    ]
   },
   {
@@ -6140,1748 +7845,6 @@
    ],
    "queries": [
     "안전보건공단"
-   ]
-  },
-  {
-   "title": "팔꿈치 관절염, 어깨 힘줄 염증까지…산재 추정 질환 확대",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlZUS21wdWhsSGdKcElPTEs4aVZ1aXdnOVV2THk1cEYyV3FaZjgtM0Rra0d4Zm43bWR6ckFUSGM5Y3MyOTN2Zko2QjNOaktfckg4QkVpbTVYQmtvVE9xNjZIYzhRR25qbmNWdmVQSTVDdDZnLXBNV2xzOUhYZHZJN3pn?oc=5",
-   "source": "조선일보",
-   "published": "2026-12-21T06:00:00+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산업재해"
-   ]
-  },
-  {
-   "title": "[송년기획-2026 되돌아본 울산시] ③ 참사 이후 1년, 다시 이어진 사고…산업수도 울산의 안전",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MFdmTnRwdGoyWG5hemRxVDhlUjNsX2V0NHB5ZjhmeXFLaDAxVmRSSmZHX1FtSUkzMS04eGxETGxfdzJPZmFxNTU5aERHVG53aUtBUUlLNnZEZ9IBWEFVX3lxTE5xbkQtak1yRVR3Q0ZlZ01JMlNMNHRkSV9ZYTBDYnFCNjU3REVYcm9YY0F4ZHdqSjJVdzFheldjQVB2bVhlbE8zMkl2MjloVGNBRGVhM21YQzY?oc=5",
-   "source": "아주경제",
-   "published": "2026-12-21T06:00:00+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "지속된 밀폐공간 질식·중독사고 작업 전 1회성 측정 의무론 못 막아",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GY3NSSUJhNC1RZ3N6R250YmpyVWdLMkpUWmw1dVVWZHRUM3RWYkRqbkVCTDktUmo2dmJBX2VXQV9mMXl5b0xQNEpCUlRRYnhXaHpjeXZ6OFpQcDlpaTVzaEsxekJHdUlnVENaeA?oc=5",
-   "source": "기계설비신문",
-   "published": "2026-12-21T06:00:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "안전보건공단",
-    "질식 사고 밀폐공간"
-   ]
-  },
-  {
-   "title": "(36) 2026년 중대재해 주요 판결",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVnAxaXRUYjhma0JEVXNUakFqVjJuZGJlQnlpZ0lvX1NfZ1ROQ1lPLUR6SE5rd3VLUlNWZ1Z3SGItbjlyd1E0b3hRemstM3VFQlA3SlFaVm5xcm1IOXhzQXA0M2ZWdTJFZ3NZeA?oc=5",
-   "source": "기계설비신문",
-   "published": "2026-12-21T05:00:00+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해",
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "기계식 주차설비 사망사고 중대재해처벌법 등 집행유예·벌금형",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TNEVBSER0ZFlwNi1LdUsxcVlsUlRwLWRQNjJRM1ZUdXUxeEFFMDdTQTNhMlVXQ24wWnVXTkVwdFRVa3VRZEdCMHpXRE1fR3c?oc=5",
-   "source": "로톡",
-   "published": "2026-12-21T03:13:28+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "상반기 산재 사망 8건…5건은 중대재해처벌법 적용",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02VFdFX2FERlBHakhaRlFqaVRVekE2Vm9nN1g4b0lHTXJkanlhOXBCWHBHY3FTRE1RVFlmdEFEei1pZzBOLU92SlktQ1R5M0djWWQ5eWdLckF5VFJ0WUlDaWV4NA?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-21T00:13:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해",
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "3개 시 안전관리자 한자리 모여 산재 예방 모색했죠",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UbUNnX1hTX0RoTkFKcnZ1NzVkby0yRHRYaC0xcEFrYnZrYWpmeERJV2NxZTR4U2NHQVkza3dTczFzbjM2ek9peEdxS3lMQ09yQjAwaDQzamY5d1YzUHRlNGIzdVpiYlJpUVE?oc=5",
-   "source": "경남매일",
-   "published": "2026-12-20T23:34:35+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "여수시 노사민정협의회, 플랜트 노동자 배치전 건강검진 개선 추진 > 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fdDllaS14cDdoR3pnTnRPSGhGMlAtRjVkT3hxd0d0SldPRDE4Y1hPVWxsb1RDUGU3VzZfTkhXWnRXbTJ5MzY2ckEzVQ?oc=5",
-   "source": "더코리아",
-   "published": "2026-12-20T19:46:47+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "쓰레기 치우다 산재 年 800건…勞 “공상처리로 은폐 많아”",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEpkVnR5Y0RkSGkwQ01BR0xNUkUtOVVQZXpkZS1ZdmZEa2VyVFB5T0Z5NEtSMmJTSHNkdk55WVp0aVNpQjNSc2N4UUNERTY4U3plWS02eEtxa3l1bDRqYVZZd3BjbUxPT3FBS3V3d3RWZktSM2dJdlpJUDk0emN1V21ycUZIREhyb2hvMFF2T3J4dFRLVG1rbXpn?oc=5",
-   "source": "국제신문",
-   "published": "2026-12-20T18:59:00+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "위험성평가 안내서 표지. 이미지 출처 : 고용노동부",
-   "link": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxOTGEyRk4yOXJha1ZuU2hOeXpjSUtHb2JDbEdWaUd3MWtLTmZDUlNXdnlJc1J3LWNNcjd3Zlo0bVUtc09CaV9BZTRxRmF5aWdwQ0RIamVzQUpRdS16ZzFzandtWHVYM2dWQWFIMS0tV1ZTeFcxaEdFRzV2RGJ4NVVQZE9Dc3dJa3ZZUzFuTWFndnhiWTNudFI5SG54QVVzUXF6dlJrQVBZMDJBRzJ1RXRZcGthNVh1d0s5ZFN5b0xReHVUY2FaOFUxUzdqRXZhX0Ryd0R2bnctQlEyRUd3S1NuZzRGOGMzS3dCRUJJR1Q4eFY2dFlHSXR6c1NwX1kydVNTYmZXZkJLeGNiMllyUDBPMnRURFBzS0tvaG54UzJvZU9mVnJTaVVLazdYZExQcTZLS1ZRemdBbU1fUTM4TVhfMmJXYklmZnl3cWU1TGtjemZoYUl6MmxjWUVBTTZPd2pBR1E4WnZjc0pocDhvX2VhS2ZyT0pLdnpqdC05dHFwU0x1ZDl1NVhkRWFySDBfQnpMNS1TRVlHTXNGVTNoZ0gtUm1BV2FINGVOcG9EOWRrSUcwZWVLUWZGbU9pNVgxSDVZaGJwR2JaT2dvbHJJeENDb3NRbGt3cHUwbkkxaXp0NmNpYnIwVFZQczYtZTlnTnRkempxd0dmVmJnSVk0NXRzamQzU05yemtaZU10Y0Y2SDNSeHcxcVN1SDlSUlkxNEVjbmY4Yy1ZQkEtRjNydTB3RXJhSkE5VnFPcS1aUVJ1ZEcyZUk5MUxMVGE1WW5acnpIVGVxNVptVlI3V1l2R0hic09HYWZRRU44OC04dzRycHk0enRxRmsybnJscHpBWFROZjRDWTRXRjczeDRPeFNpbGhRRXZfaGJBMGsyenNhVmYyRDVpdVpkcW5CYWVYWFZhdHl2SkFubkg5aU1CeURoQm9qdTJfSVVZbkJhd2xyMEJtZlRqS2pQMTdXenhoX2dQYW9vSw?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-20T18:08:41+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "위험성평가"
-   ]
-  },
-  {
-   "title": "평택 물류창고 사고 수습 지시…2명 사망에 특별감독",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kX3Q3TTUwci1ZeWN0TVdIbW9QLWxXOWN5UjdfZFV3Z243blNpUDJ4eDMzd0Z3NFo3SVdtcFhtLWZucWRWdE1BdzJ1cEp0U2hETHAxMXdZWTEtbk9vaFpqVEc2Q3ZLVnFrekNNWDdB?oc=5",
-   "source": "https://www.newfilenews.com/",
-   "published": "2026-12-20T17:42:19+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책"
-   ],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "참석자들이 5일 서울 종로구 경사노위 대회의실에서 '소규모 사업장 안전보건관리자의 활용을 위한 방안' 합의문을 채택한 후 기념 촬영을 하고 있다. 왼쪽 네 번째부터 김부희 고용노동부 산업안전예방정책관, 임우택 한국경총 안전보건본부장, 박두용 산업안전보건위",
-   "link": "https://news.google.com/rss/articles/CBMipBRBVV95cUxNLUg0Qk1abG5LeGloUTI5azRrVmxScWpjbjdsV2NVazIwTTdyZkV2eFBtdHNqSmY4Y3pQOTRkbDBtRUIzOTQyOFcwaXpZRnVQa2RaY3hjbXFkc2NPZ2x2ZWlLTUdVYTE2VWtTRE1xUHIxb25OMFBfRjI2OHNISDFKem5QbzR4VzNTRTFLZGEtUW42YjdxVUh2dzlUNS05ZktkSUpuZDFGTXpSM3R0TGd3TVFWcjBPWXRzaE5HbG5EVFhWZWtEdUFhdG5LMElsZWk0em9kbDVnOERpQzh5bTgtYTVVT005c3RWZzBRNEhtNWhUc05VQzNGRkgtOUdpRUhVT3lkRjdlb3doOVctakdkVlBoNXZ2VTA0UGs2c3ZZbXh2cUk0R18td2M1YjBsVzRYQURFWC1BUnNkWHhhVzZSVHNoQlB2bUExYjdYSGViMnVodnNXdmdEZnkzaFJidVVGNllJQW0xQUFaSkVOZm95MkNQUDNjZ0pyaHNHcjBvOVp6c1phaFhUa2ZUQWlkQkVyMWRyNDM4TFg0TUV3a0tjVm5qbUdKRGNvdHBCMGFGQjlKYmFUUXUzNW5oaWJVUlFGWGNscDBxeWdxTi1rbG5lZl9YNkJzaW1nQ0dMUVhRaklpQlRyMGtkRlFVQk1YVDJOa0VTTGtYQ1ZJY3FCMGktTGxNYTdxSzZmNG5WTC15djF2QkFiSkFWVlpydloxOEozdlc5al9TdVZkb0R3QmN3TlhtcE1XZllDbkJFeWJER1Q0YjdVRDVUSkFBODlsbzFqbkhXbThadHNyR2xSSzAxZ3FadUZlbUtzSDMzdl9GVVJ6VkpOQkF1aW9BdW55TUpuMVpvY0FiY3dpaWNHX0FWMHA4XzdVbGNvYjRnRk5Xdndta2Q0Sk56Vmk3R1R5S1J4aFZ5U0o4bk9TeGFHbTRwY2RQM1lMS1F2bGU0Z3dNRDl6aHZNOWo3bUYtcnFJcGxfRmhPTnBialVpQTlaQllXNmU1YV9ZeGZhczhGaEh3bHpSTXI3MlIwaVlZaWxXdTR2cW9Oekhjc2JvMTN5bFVYekRuOEJITHJ0blEzUWdFMDJNMXZEMU8zTEk2OEp0OVIxc1NEbE1RWHplRXBuUkoxb0xLNjRDdndqNUVWZHVYQzZBYUNrZENxclIzWUJMeUJqRDE5Q3kyYXVRcjJkUGVsWkhiYUJxbkpGVnZ0R2dKZE0zQ0VSSjhZdTRRaDNoQ2xlOUpXbGRaeHlpdVpXZlZvMWVaNDlidU95Q0l1MG5vN2JoemZ4Rld5bnR5eUcwS2tPVGZ1MlMwSVB0eGtRVlc0YUs4SVlVT1VtNkFqTWo3bzM5VjctNnRrSmpha2hkSnMxdkpZQmd5Q29abHd3Q0xTYzVkOGNKTmdIZVg2LVlvN1M1Q0RDbkZIeTAzOVpoVHlhaDNNWmpzVXRrODV3UE44MjZCOFNXVEs3djBXQWNWZVJGR0FrSktmcHBaTUt6Zk9mdXRCRG9kZnhzVTJMMEhYMHYxd0JhYUFWcmw2clJsekg5RXM1b0R2ZTNmMURad1BWNm9nQXVXZ0NSejJ1YmwxLWNqanFHd3htbTVrUWp6cnduMWV4NDl2RHlqWEg0a2tBVFlCUlJCZ1lTV1hmSlFrblVzZWMzcm1EYXdZQ09rX1B6Tmh0WVFGNnFrZEh6RlpEMHhDU01qNFRTR2VzcHVJZzdhTGFvZmZORGRiRUh6OUF0bW1ZRzJsX3hsZlVrZ3dYbS10MDREbU9PM3dVbGVMdXk0T2ZIQmh3U0tzV192QjJTa0s5SUozcTFJRVAxN3ozQmlHR3FhV2JZc3l6NWJTenhXVnJKSGZjeTBFVGFpYVh3SUdsSVpyS0pzNlN6RExaQ2JUb0hoN1FlM0V1Qzg1bC1tQzhMX1BmVzlST0x6Slh1bF84N0N0YkdrQlFvaTUtV2hZRWFmZUU0NzZsYXNtUXJjUHlXM2JnX0lOZ3FHY2VDOThXRWZNTE1VZnZvbENxSTc1cFRGQWtDNDFhdUdkTE5NLW8xVnU2REhKQlhyMnZwM0c2UFVueDAzdDcxNE5XRnlqU0VnXzl0ell4VVB5bmE0QVBJc3ZOQlNRWnZ0TkdLYi0tNWFCRTZrWWt5SlpYdk4tWHJVWWhQajVZcGphYkQ2c3pnLXYzTlRsQ0hGQndhQ3d5a3lhcDdGVVJwa1paRUFDOVVueTl3R0RlT1FKQmZyaGs1LUdnc3dsSHdMbWVQWWEyZW9WQUkzNXpYMFk1c0NXNWdXekk5bGVyS0lkZjUyRU02c1VLX2IxSF85ckVnLXo0LVJRWjBONGlQRWE5QnpKbk0xUUl6OG5GeXNndW5tWEs4X3hiNTVkS3JpRVVURW5xSGg1Qm1vLUlpbk5WNktpUVVuZlpQbEJ1T1ktdXc2QTZDNjhlQ1BNTEVGM0JtNlZmY2dmcTlpVTZzc3FlX0ZDWG1ET1Q0T1NFdGNwUDM5QWp0X0FlLUJfcUFoNFE1b3VVcmFrNjBOZkM3WThLaFNBUmdxVmZKWk9VX0l5VmdkR2JmTFlyeVN6eHZmMlB0M0paUUVrWXhxN1ZxVTdURDBkc3JIS1BoYTRyLTZXX0M1MlNRd05rX080M1JON0FpRFlCOGpyRjVhbFJXbWNQTUh6TjBEUEZjMU11VHR6V0ZsSjN0SGc3Uk5wSGE2cTI3VGZHNEJvNDVjTnR1VlpUZi1nd2FfNldJcHZ4bHM1QUM2aVdKWm55LXJNUkstdERMeGxqbUswTmt4WDF4NnZFUmZwWV9JcUVpbzFqNmtscXhlNzZWVmppOFhZSHVfelV6RmdPNC1jR1NHWHRNeXBNTGZKV3l4V1NOTnM5VkJ3OEVLblhOLUpWOFpHV2NqSDl1cFZjd3VMemdZT3lqamVPT2M1eEJNNTBxTllJVzdvLW5BcWxnUkhmaUtHcW5DVlBPRG5wbVVsd1FReUxBbGpQTV8wN0lZRjYxMVh3Zjk0TjNzTjBCODJfYmQyZU9wX1BjaDRuRVdlWHEyX1gzUE8wdllaczJsbVpxb3phOWZDNmdyNGFUMHV0YVBxTGFLdUYtNFZuRUNjRDVpRTEyb3dDVDU3M2EwRU9Ya3lkSFVFT2lONHY3c2k4bW1uU1B2S0VBU2VVaEpWWnpBVXdJc2QxTjdCNUEyT1RUNzZjc3pJVjZfSEdXTTlUX0hHb01EMndXUFd3ZWxrOVJKYno3bVAwZ2hOb1l2OGFjNDZhMm41VFltalluaEFyR3N4Qmd3MDgybnVEbm10OXpLMXNFRlNwZGpuelpDT3JObDR2TVNWU0Q5TktKVk4wRGJWSDdxQUZLS0lRY1Z1NElia210SG1wWnM3OHJEZGY2LUYycl9rLUViS18zeFZHVENFYVR3Z3EyQ1BlYUNiMldyajBUNXJKTkF2Ti1xdl91RGtlUmZSdkV3VV9rMFJURkdsYV9BSzBkX3Bp?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-20T17:25:08+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "안전보건공단, 외부 전문가 제언으로 사업 투명성 높인다",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ibnh1ZVpoVnN4M1J0UHhRUHlEN2ttblZUM0I5eWVUSXlqVlE3VmJhc2RyWFY5bjlnUFVpU3pncEdXMXJYanZoZmgyQWlERzVXME5keEFoMVNoUnFXRDBlbW1xWQ?oc=5",
-   "source": "국토일보",
-   "published": "2026-12-20T17:10:38+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "산재 사망 4건…민주노총 \"충주시 산재 예방대책 수립하라\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LWVRaeUNCTjlyRC1FN0xGbkp1eTdyYWJJSmJyS081VWVPWERudE5KV19CUXh4a0VFV1dGRmk0a1NkQTRMcGtydlBUV2RnUVZNd1ZzeWtlSUFqcDZDRmVqQ0tOcWZPYkRTcEJHc29ZdDM?oc=5",
-   "source": "충청일보",
-   "published": "2026-12-20T17:00:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "예방·교육"
-   ],
-   "queries": [
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "12월 8일부터 지방노동감독 본격 시행 “경남도가 노동권·현장 안전 직접 챙기겠습니다”",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ucEwzY2RkeXgyaHY2NVdrVHVqVnNEYTRwdTZaNWk0ZkhXZmJfcElpSmh1OWphUUdjaV9TZkN1VnpWWUV0VkhCQzAyQXNBdEk1MmdoVUwwX3h1cDh4SE0yak5KcjlPVzdCUmwwNFpCUEVlR0VqRmVv?oc=5",
-   "source": "진주인터넷뉴스",
-   "published": "2026-12-20T17:00:00+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "근로감독 산업안전"
-   ]
-  },
-  {
-   "title": "뚝뚝 떨어진 매출, 배달 뛰던 사장님 신호위반 교통사고로 사망…산재 인정받았다 [세상&]",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SZ2djcllUZFlqWGNVSWl4QW0yZjUybnBucjUzOHc2NE1wdFBaNGJCYmpmQ0FTNjRZNHJYV3NMR0NRcXk3Q3hzYXp1bXlxd3h0c3N1QVR3?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-20T16:45:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "우크라이나는 러시아 정유 시설 공격으로 대형 화재가 발생했음을 확인했습니다.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2twRVZsWU5wMVl6YklHcXJFM1AzUlJ3QUltTTlmNEFhTElmR3g2WW5YU0xmUmtVRHFwWWdGeEMxakhaemlMaWNic2hnYXc2V18zRHZhRmZ1V3hWajItY1ZRcmRUc2g2TEs5VkJXcTNhWWxEZmthRFNEa1FxNlJDVmJEM3g4ZGgxTDVVWmcyYzVoUQ?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-20T14:20:35+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학"
-   ],
-   "queries": [
-    "폭발 화재 공장"
-   ]
-  },
-  {
-   "title": "미 정보당국 “세르비아 무기 공장 폭발 배후는 러시아”…동유럽 공포 확산",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GREZIQTRmUHZicjhPbDhqNG8zbUhXelpFaTJVNlNjMFdXSnREeEdVR24xZ0MyTGhveTRoQ3N6NDNuVlNoU29pZ1c4QTh2eERIX1N3RkJkakVKWFdHNy1PSzNhNUE2THJmaTFqblJ3?oc=5",
-   "source": "한겨레",
-   "published": "2026-12-20T13:44:00+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학"
-   ],
-   "queries": [
-    "폭발 화재 공장"
-   ]
-  },
-  {
-   "title": "세르비아는 자국 방산 공장 폭발 사고 조사를 위해 국제사회의 지원을 요청했다.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmozZTMybUZmTmRqaTU5MkF0TFJtaTM1eXdQWDRLMUVkREtWZzl5dTNKc0tnUUMzZnB1ZVlPeUxhU09BdDZ2NUFXeXZWOTN2VVZBZENwVU1iUTNsZ0JMUmFGZUpxQWY3eE51cXgzRXBWSk1RTHJIMEFUQ2ZjMDFjZlN1LVlZcnlpQmVOT3Nqbi0tQmU5QmxBMg?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-20T12:59:03+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학",
-    "예방·교육"
-   ],
-   "queries": [
-    "폭발 화재 공장"
-   ]
-  },
-  {
-   "title": "위험성평가의 길잡이, 사업장 안내서 배포",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BX1QzbFdIbXYzRUluTVJCNjBRTF9WVnhUdmFxY29vQXJtelVuM1RsZTNVM3UxZ1lBOGxsNnUxV2pRSmFxV18ybnAxUFMzWXRqQ1V5WlF0QjRoZzA4cXp1UjV3?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-20T12:51:27+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "회사 승인 없이도 가능하다! 명예산업안전감독관, 노동조합이 알아야 할 권리",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhYTg3U0kzMjIzTkozWHEwSzVScUs1Q3V3SVZVU3g1YWVTWWFScWd3MWNubVVfN3lCbjVqVDNsXzBFbnlPbVZYd05rekVxei12Q21fSzRMejRsbUdVTndqYllrOTFjZw?oc=5",
-   "source": "잉크뉴스",
-   "published": "2026-12-20T11:11:49+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "원주시, 관리감독자 120명 대상 산업안전 직무교육",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54dkl2OFlZeEJiVUZEeXBVRDJsbVduc0xjdDB3VWxnZ25fWEx1b05ia3BydmpGQ1djQWNvWU85U1I4ZzVVakFrVW9WbWdvYW43TjZOMk5YcFpKLUk?oc=5",
-   "source": "강원일보",
-   "published": "2026-12-20T11:02:43+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "법령·정책"
-   ],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "양주 건설 현장 60대 추락 사망…중대재해처벌법 적용 여부 수사",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50WlUzbWVtMFF3RVVrbnBybjJKS1lnWHcwWlFHa29uRVJaRk5aQ2hFVDg3bzJ1SWFBNDJUWlBEQjlOOGpOMWxkSjVn?oc=5",
-   "source": "얼리어답터뉴스",
-   "published": "2026-12-20T09:41:53+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책",
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해처벌법",
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "세르비아 방산공장 폭발로 16명 사망…러시아 배후설 조사",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHUHNBb1dBUWZveVRkdGg2U19sVXlmdm41YlJHZDU5cE9HMHhtbURQQzdnS2htY0IzclVVeWpjbTFjaWhmTEFxMGJHbw?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-20T07:32:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "화재·폭발·화학"
-   ],
-   "queries": [
-    "폭발 화재 공장"
-   ]
-  },
-  {
-   "title": "건설사고 1순위 '추락'…위험 줄일 로봇 가로막는 규제",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YOXYyaWYzVDIwS0YtS0lWeWVHaEsyN3dwZFlLSUhkUUlET1FTSUw3UDJRY3VmRWJmVTN1bDRKRWtpd1cyRWFwamZzV2N5c3ZwaTA1bkFIZ25zMXhVSl9NTmRwMmZCckRVbEHSAW9BVV95cUxNTjNzMVFON3BmTFBWY2lPWURuU2RIWE95OEFzNGJtN1lmT3h6OXl6anl0dkx4c2dzLVBjLVptQTRSQjA3Y0N5eUNBN1Ita1dlTnRpR3RhRl9qOTRnRjctM3lCRlBYaVJ4ZEVOdHd1cGc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-20T06:45:00+09:00",
-   "category": "건설안전",
-   "tags": [
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "중대재해처벌법 등 상상적 경합 유지해 검사 항소 기각",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51S3BNQW54Qk9OWVBnYWRkS0hJQUxfUHpXUExKQnB4LVdMM1NXS0ZLdmRsZ0hjYXdxbi1UTlNnUGJXSnRMUWtuM21hbElMbWs?oc=5",
-   "source": "로톡",
-   "published": "2026-12-20T05:56:09+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "프랑스: 프랑스 동부에 위치한 사프란 방산 공장에서 화재가 발생했습니다.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcktHNUM1RjRWSEhLWXRxWVdqT2NPWldpTzVnT0Nrb09rQlBVNnRpbGZvbWJxSUloOU9yTGVSdElBOHBOUkxGOUdoa0QwNFZ0WUNwMjJteVZEQTktS3ZIVlV2SEs1V3Fic3NPaHU4cG12eERGZ0s3cFdYNHIybVVTUy02aTktbm44eWFmd09mMFV3cXRqZm5aME53?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-20T00:31:53+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학"
-   ],
-   "queries": [
-    "폭발 화재 공장"
-   ]
-  },
-  {
-   "title": "양주 건설 현장서 일하던 60대 남성, 지하로 추락해 숨져",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10N3ZvbUphYTJXM2lSc2ExQVY2WTJEVVVBa0dCUWpnUWRORGx6Uldvd3NiWVM1eTBXS0VRTUpqdFZPTkhMQmZuY25VaTFCNzZxaEQ3YU02QnlhR3o2THhTU25nZnpPMlNMY3c?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-19T22:24:16+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "양주 건설 현장서 철근 작업 중 근로자 추락사…노동부 작업중지 명령",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4c3NIMFpFOThwc2w3azFIRDBvelp2ZDYxTjQ5OVVZVEQzZEpDbFluVldNSXlBdF9rdDRVYTlUelhvU1cwQWdncVdlcjVjOWRYZ253RE1yU1nSAWhBVV95cUxPTFJxS2NEWTBUUzIyNXRPRVg2QmZfbzhWS0xqSEdPcVQ1VUtIVVNiZEJqWHpheHpvaHpMYmhRZjh0emtERWdDNy1ObTgyQXd1dFdHMFU5aVBWMU1IR2NRaktzQTR0S3NqbQ?oc=5",
-   "source": "매일안전신문",
-   "published": "2026-12-19T22:16:58+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "양주 건설현장서 추락 사고…철근 작업하던 60대 숨져",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12OWVLcGhxMzE2VFg0Q2ppR3d3Vk1JdnZwbmxZVjJXSHZISklTcU1zNjlZLVlrU0xZRTUyanhReF80TVB6X3VuTVo0Q3dFNHlQOG9zR3BYTTZORTg?oc=5",
-   "source": "경기일보",
-   "published": "2026-12-19T22:05:12+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "경기 양주 일성건설 현장서 60대 목수 지하 2층으로 추락사…중대재해법 조사 착수",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZUGg1aEJ1aXlKTF9XdlJ3MEVGYjROSUlHTkxfc1dNSmJ3cUpkQUdtZ2k4emhVZXZJSF9KeV9icW40WXVScWF2NlIxWWZzenNVQ0o3SG5XYkpUZw?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "2026-12-19T21:44:03+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책",
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해",
-    "중대재해처벌법",
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "[속보] 양주 건설 현장서 60대 근로자 지하로 추락해 숨져",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uN21TajVDMWVfeUkxeEZxZjZDZ3ZtN2RDX3NPNW01SXVzQUx0MTF2c3BVZ2VXNFlHSENRbklNV09OUUc2NTl2U1hWcnlyQQ?oc=5",
-   "source": "www.dt.co.kr",
-   "published": "2026-12-19T21:40:24+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "양주시 남면 건설 현장서 60대 작업자 추락 사망",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aOUlNOWltNko1NzlaSFpLZjRkQWJWSE42eElIRk9BcER5cG5VYTZHZm5EckFsalFoWmVOQWV2dnEzTi1hbGp2eUlVeWtYaFdrVnNibWVn?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-19T21:32:01+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "양주 공사 현장 60대 노동자 추락사…중대재해법 위반 여부 조사",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PYnRDQktmbVowY1NIZklXSjFoai14UkRVOFpSQ3Y3OW5FODJualdOMFpNcVZTX2pGS3JhODNhc1NQWWh3bndDSXhCZVlzbHc5Zkoxa0xB?oc=5",
-   "source": "중앙일보",
-   "published": "2026-12-19T21:17:17+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책",
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해",
-    "중대재해처벌법",
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "인천 덕적도 작업자 사망 배관 추락 사고 발생",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qQ0ZFZnJIX0pZeEljT0k1V0U4ZzZYdjhiTTRscTF2UTd2ZloyN3d3VExHazhELW0xbVNZQ0U1cUhIczBBRjBwZkptZDVsRXpwaUdXOWVEVThweW13dUFOT01EUHJ6UQ?oc=5",
-   "source": "판다랭크",
-   "published": "2026-12-19T21:06:45+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "철근 작업하던 60대 노동자, 양주 공사장서 추락 사망",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QU2NGOE1CQWk3S0tJS0hpNGVMUVRLbjF6OWlMWU1PbEEzUEZFdjJKVDBDMTRUc0plVVNBaW5JY1hiOHZqVlRwdWJNMA?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-19T20:40:59+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "산업안전보건법",
-    "중대재해처벌법",
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "경기 양주 공사장서 60대 노동자 추락사…중대재해법 위반 여부 수사",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQUZvNjIzY1lWT3lBV2NsdkZPSktIU3BtRlR2ODNBVUJ5RU8zbktPVlZZQUNrMkpZUEV6dXNpWEJDeVZVTzkxeVFWTVlqM2VhZElVWGprWGM5dEU?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-19T20:39:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책",
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해",
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "양주시 건설공사 현장서 60대 노동자 추락사",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pcTdySG9sLVo1WlFnTEktN2pOclFvY3pZVFhMTU9FazVfTzFfQ0kzeEZwS05mekdZSHg1eVZHOWVEcGdkbG0yVktBSlBOU0ZrcmpZWEpjaFVtZ9IBX0FVX3lxTE5hdUxpUmVIeUhkVllUajNndzZjZVg4TEctREQyMWlUUU9BQkh5SE9ZV25HR2JBSnZGbG5uWjMwOXU2QTMzNXRJQlNocmlIVk9QNzJlUDFWTExxMC1CLWRR?oc=5",
-   "source": "경향신문",
-   "published": "2026-12-19T20:23:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해처벌법",
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "양주 건설 현장서 60대 근로자 지하로 추락해 숨져",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CT3JVOVhvbVpHMkxiY19CUkxxLVV0ckpVWlNNZy04TjFWT3A0cWJFbDlEQmhLRzIxcXlBcUpJR1BPSm5xSzJFUEJQVExnSVV3VnZtSWJyU0xDdmfSAWBBVV95cUxPREFYd0Q4SjdPay1sem1TUkVWT05hV1F3OGlDRmFncGlKcFBFOXBUX2h6ejBQeHAyRmNlN05LY2VmbGN0SWdkeG1ENDA3aVZTdmxub0JZS3Q0ODRQTWxEelc?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-19T20:16:29+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "경기 양주 건설공사 현장서 60대 노동자 추락사…중대재해법 조사",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fNUVTT0FzaWpJa2FNaE8zOEMyWVNaMzAwbk8zQjM3TmJGbXJiSjhiSDBmWVVFaWhCRGhHUXh2M1Zfb05SMUVfekVyNnJKWFl5UFhHSWx3a1FtOE1RQ3FGSNIBeEFVX3lxTE5JNXE2aEZIOUxWN1E4UWZMUVp0elYtaTI5QlNGeGhQdnB4TnpKdTFwNDEyRktXUnpiVXBDUW91NnhOOGlFQnluTjBHcFlBVjVZM0ZfVFRSaTdRdVdxSDB2aEI2Uk1hYVpWVFdxbUlnVVR3dnd6NzN1Rg?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-19T19:52:03+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책",
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해",
-    "중대재해처벌법",
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "일성건설 양주 공사현장서 65세 노동자 추락사…중대재해법 수사",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HOEtCSnZpck9XVmRqNTg4X1JtWTU2TkNJbURaR3hDZjlBMkZ0LXRSLVhiNE5OV2J4QXE1M0VCZEVlZnJOTXpzbVVrR3B0M09LQ2owTmNn?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-19T19:03:49+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책",
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해처벌법",
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "3일 부산녹산국가산업단지 내 화학업체에서 열린 '2026년 재난대비 상시훈련'에서 현장 대응 인력들이 유해화학물질 누출로 인한 화재 발생 상황을 가정해 소방호스로 화재를 진압하고 있다. (사진=한국산업단지공단)",
-   "link": "https://news.google.com/rss/articles/CBMiwA1BVV95cUxQRVBMTzBmVjdzWkpFdjhiWEpoLTJHRVBXaE5zR1JOcDljWUdpV3BEVUQ3S25zczl4SFF2em5VdGNzUFhZUEJ2ZnJOb3ZIeXFTVmhaUWttOTVCdDNnYjcweTRPWm40Q1J0SzZEU3FmTEFxQ2tKS2Nzc2V6UEVZMVVQSnBxTktxTGNfa2Y1WEszUU1RZVg4d21JUTNXa2dqMkhvWFpsOHdRNUx5R2hEcGRieUM0MDZUeU1kbUZ3LUlrYmpzUFV5bmVLR0JtVUV0R2JzY3JYYWxnTmFTRFJabElUNDc4RDJyaVFDdzNVZHB2ckpOVk5vTTZpNEJLdXRHbGRnVjVhVGVkQmpDVGJCeEJwNWtCdnM5XzhtbnN5eGs1U3NEaUUtSG5va0xTczVCUDVydTA1cXluc3FPRXR0NjlObnY0OWZFQ0daVEVvdWZLMTRMdTNMTDhVRllSczVLUkVxMUsxTW93UTU3WVVTQVlXd01fZ0R0cjl4cmNOd1hNTHVNbFMzOTZYSHBhSlM5N19nQy1HNWlIVXlXNEFKQkNDbUUyU0tqSWp2T2owWnRvZndmY3A4ckt3djVlcFdrX1YtMkZDNk1weXlNX01xVFRFN0NVSVJ5c0RjNjVORkFrZFFUaUp4d0VONFk5R2dhQ1BBTGpGS3RPcHYyMEEtZlhTc2RzaXhPTVVTWDVSbU05cXdNZVpTbWdNVGtmSDlvVzJhTk00VURhTUYtU2hDalFhODJTOVp5SV9JQWRLVnIxckNVMl9IYWtUZ3kzMlhYWDhVUXdlZkpSSndQMzF2QzhaaE85TlpMMUxLbXdjZEs0U2xxdWJnZXBicjB3djhicEtva1lBcGU4UFlxaWRKOXdRYUwyZE5oQ3M2WVNFVUl4WGZKY1ROejlGZ2ZEbkZDbEVyN0h1UDNOTXNoUTlpTXFFUHhFa0NMMWZOb2ZYZEJ6MmNmR3Y2NkpZZ2pEcFBCenRtZlNqY2VMOE1wOWR6RnpiaDhNaEg1V3FIa2RlaVFpdU1fZFY3MFptXzVaYlFFU1pwQi1iRUIydGtOWUdIbmY5cnZPTlBhX1ZoTk84d2NMUGxTYnlWSktEVjdheDQ3cU4zTDJyYThjcVJNczZPcFg4dkRVWG9rNmNyTzJqVmNWanhZYmxteVFkZk83RVlRSm4xT1FTS0plN0VkazlnZjdwSFVPUVFGRVBMTUZLSXhmMnVjQnd3MlRBaTdvT2NuRk9XdHl2cjNNVFdGY3c2RGtQWVk4VnRGeXJ0dFgzOU1ycU5MQWlGMWlTRXBOS3RpTG9uSmh2YlZ3Ymc0RTMyWjJVTk8zaC0zTzU0clZNNG1oNjZaaXl1bGh4T3ZvOXhyc0ZQQ0QtaWY2algzbU1NVzlBVmpGNW9lSzk2d2FORGFvMDVMcXFpZHJIUjQ2dkJJRTBLMmluT1VwZ1lNZFRQYko1QXJMdGNYTVdXQ0xMOG5JLW1NaktZWTJNdEhaOHVVX2t4V0pYc1VCUFhwV0pVMjJJang4c2RMc2xpQTJzNGZsSUlGVXZ6TzlURXpVamdqQXNZSUozZXJZUDB2azgtUjNWOFQtM0pXMHRodkhCbHBQenBiaU5TRW94OVFIVTh6aWRUa0VBdnRJRXE5aHp6WXlwM2x1V1g3elpZUkVVMTdMTDl3LXd5Y1djLW1wSzliNHFDY0xjYXE2WXlEYm56Qi04TkNNS2RBSzhlLURLN040UzdSdVBSMUlXNnhVZkgwYVNzZ2lvSHlfSUE5WVh0OExEU3NINndWWUNSRV9KYlJVQWlwc252R09mWFNGOVFhXzlaNjBBQkg2TmJiV3BvcEJxSlJ1LWtrOVpaa0pPS2pJTkFtVVVLWFNFbkVWaWtUWGswRE5henV6bXllR1RvYVBBTElEQlVxMXZXWXV1M1FWWXFhM2JDOXFTSHh4bUFyblZlN1BqRnBQNjVKYjhDdHVfc1pwS2k1SW1xLUpjWDE1YnV3MERlSHJWaGcwbVVGM2I0Z0pqWk5pZmlWem4zWk5BNy04d3lYT19iN2l5Ri1XWkgxbEhYODllbE01SEVXRjdfYTZWOUN1T2pyM2hfMFl5RV9pc0IyN25HTG52Q0dxMTRpLXlDdU9qLTlYT2dKU09oZzFGTm8tUU42Y3lvQUw4UVM4VHZTZHNFUExCY3pXWkFObmx5RmM0UC1tOGN6bGtGYVMtS3A2STZMeWVxZndXV2ZwY2xqVWd0aE1RVkhwdmVlbWd6b2t3dXpTNHZMZ2RPNkN0aVQ5YVJyU2xjSlVsUExOS19FelhrbHdGblZVVGI?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-19T18:02:49+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학",
-    "예방·교육"
-   ],
-   "queries": [
-    "화학물질 누출"
-   ]
-  },
-  {
-   "title": "안전보건공단, 제4차 KOSHA 옴부즈만 회의…제도개선 과제 4건 모두 완료",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBROU52d2xRcFBoVVItdHRkWXkxcHlpbjUzTzJ6eHptLXZ0SERVM1N2anYtOXVmckNIX3VfeENOT1lrMVhfTU1EOXlHUUItelM0a2RKSVVCdk5TU01tMkJrYkNJRFV0ZGdMblA5MTVhZw?oc=5",
-   "source": "세이프티퍼스트닷뉴스",
-   "published": "2026-12-19T18:00:00+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "화성특례시, 서무·회계 담당자 특별교육... 중대재해 예방 역량 강화 > 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LSHlQdWprcXJaQWRNak1ZOXRkSGVCT1FSdG1hZ3o1dTFpc250QXRSZ1Rsa29OMUtRekFVMFpWVndvSlhmR19LMnlYOA?oc=5",
-   "source": "더코리아",
-   "published": "2026-12-19T17:29:29+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "중대재해"
-   ]
-  },
-  {
-   "title": "새만금개발청, 28곳 건설현장 겨울철 대비 안전점검 돌입",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBROWJLTEIyUVExc09DOWNjcV9UcHphM0E1ZERnVmxMUE5WYmxlZ2o3Q0lfWnlLVlJZdnNPdzV2aW8tVTRUR2VVcHkzUWNkVmpqWWFpRExrYXBFRHlpYmZpc0JvdUNHU19CYUV6dlZBTEHSAXRBVV95cUxPd3RRNGo5ZDJuaGRrMGVuUEpmS2lUTk0xN3NRVWQ0akU2VFk0c0VoVVpsOUNtdk9zLU1hSS15UU1oZk9LRE9vVU1HYk4xMGlxM3lEQ2Z6am8tTXp4Z1h4bElWeXl6VzJlSGo3andYSG42SVJxdw?oc=5",
-   "source": "시사연합신문",
-   "published": "2026-12-19T17:00:00+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "건설안전"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "납 수치 낮추는 주사, 지키지 못한 건강... 한국산업보건의 민낯",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcHlueTZRM1Y2X1FKOVVvN3BzWDVBSDZFRWM5ZVJJcTBuUHl4OWxLSmxqUFdjMXptOVRCRVJJM2lfU3pzVzl2eS1ndU9sWVRUUUVSUHUtNGxuVWVYWFFWYi1BNEtfLUNjQjY3cDJra2E4VC1r0gF0QVVfeXFMTU5weW55NlEzVjZfUUo5VW83cHNYNUFINkVFYzllUklxMG5QeXg5bEtKbGpQV2Mxem05VEJFUkkzaV9TenNXOXZ5LWd1T2xZVFRRRVJQdS00bG5VZVhYUVZiLUE0S18tQ2NCNjdwMmtrYThULWs?oc=5",
-   "source": "OhmyNews",
-   "published": "2026-12-19T16:55:00+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "직업병 산업보건"
-   ]
-  },
-  {
-   "title": "의왕시, 2026년 하반기 현업업무 종사자 안전보건교육 실시 > 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EZWJDWmZGcHExbHFLTTRKVk1vdXBPWS13LWdqWDFTck9MU0ZKT2Y4LWtlYVlzR0dqVUNkZTBVTUpMWG5FVmkwZzBkWQ?oc=5",
-   "source": "더코리아",
-   "published": "2026-12-19T12:29:31+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "산업보건"
-   ],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "안전보건공단, KOSHA 옴부즈만 회의 진행…제도 과제 4건 개선",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TOVNJUElsdjBkZXJOU3B4SXQwdEV4eXFSUUxqZkhCbVdscjUxVU1ydE53eGxZTS1obUxsWlRWZFlYYkYxUDNaMTI3NWttbXB3MnNKTUJ1dnRJaUk?oc=5",
-   "source": "에너지경제신문",
-   "published": "2026-12-19T10:59:20+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "오늘의 건설 안전정보 한눈에…안전관리 상황판 구축",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQ3lKY1ZLNXF2Zm12emJEWUh0dTdjSktJWFhzSVZvR09UVnc0SVZLS3VfWUIyazJBbUpmQUhvTGFHYU56LTFjSnFMQjNQbWxFR2EteGRIdmlrTm5YNlgtRkJVNEtZaGdRYkE?oc=5",
-   "source": "토목신문",
-   "published": "2026-12-19T09:09:13+09:00",
-   "category": "건설안전",
-   "tags": [
-    "건설안전"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "산업안전상생재단 제2대 이사장에 권기섭 전 고용노동부 차관",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xWG9JSzZ1UzR6aTBKUzJRdWFlNlctZVdKQTZJS3M1dHpHNGZnU09TTzBpbWFYWXVETjVnQjBJZldfYjNOc2FjSzl4aTRIWHpwaURRWHhYTjIxT1ZzdWF3eXRGQzhROERUenRCU25Zcw?oc=5",
-   "source": "세이프티퍼스트닷뉴스",
-   "published": "2026-12-19T09:00:00+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "꼭꼭 숨은 채용 플랫폼 ‘산재 정보’…“개별 공고에 표시해야”",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rT3BYeGdLR3VvRHdjN3dOZHJrNld0QUpMSUs2c2w0Tzg2a1V5Y1hoeGk3LWhFWENUX3ZPeGw2NGxBaTkyZWRSX1hDQkVkeXRyX0xOTTREZFRFYnhQbTg0SWtXR0xJbm9hcENhUmpDcG4xZw?oc=5",
-   "source": "한겨레",
-   "published": "2026-12-19T07:58:00+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산업재해",
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "[이슈&논란] 2월엔 한국인 추락사, 12월엔 작업자 부상…삼성물산 시공 美 테일러 공장서 잇따른 사고",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ba2hnaU5FajgyNUpqeU9vV1VHbFJRX09lWVN4ckU2UEczN3QtdTdqUkZsY0JfaTB5ZEgzMWdWWVlPWlM2bElfY3U1bzVpTENMVXZwd1lXZmZLRmNQLVd0Yg?oc=5",
-   "source": "뉴스스페이스",
-   "published": "2026-12-19T06:30:33+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "건설안전"
-   ],
-   "queries": [
-    "끼임 사고 공장"
-   ]
-  },
-  {
-   "title": "가톨릭관동대 강원근로자건강센터, 지역운영위원회 새로 구성",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5INDByaWVoNnpobDU0UVdZM3V3c1RSVDE4eVZUZWUySHE5S2dpSUNBeGlsYzhoeEI4ZXhNc3VOR0FFaFZPeDdZdmhJaEgyNllTTG5adnpSZng5NWROMnlrUnBSc2NyYkpPR0tXcnhkaTZUd29wMnlrbDMyTTY?oc=5",
-   "source": "비욘드포스트",
-   "published": "2026-12-19T00:31:59+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "직업병 산업보건"
-   ]
-  },
-  {
-   "title": "강주엽 행복청장, 중대재해처벌법 의무이행사항 점검",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03RXE3cU1ZVmlFX0l5WDRoaTd3TnE0eU1XRUlTN3FfY1E4WW1QN3JnanVuel9sRFpCd1MtMGpBOVFhY2pPS0NUZzY3eGhpQVVkZkZLLXFJX2VtR1FsLS1EVmhLS1JNWXBkOVdQVk92LTd2Z3l3WDhabHhnYw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-19T00:16:00+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "SK그룹 계열 SK시그넷서 중대재해…퇴근길 근로자 사망",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45ZkpzWEowdkdZZ05hZE9ZTEdBdVJ6Z0tBUGMzWWJnVTA5ekNWa3pwN0pqVHc4emVGNVRPX1hvUjJhRmN1OVBKeWptVFRvcmw5S0EweHdvXzE0aHVBWFk3MlhtMmo?oc=5",
-   "source": "https://www.ppss.kr/",
-   "published": "2026-12-18T23:12:48+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "중대재해"
-   ]
-  },
-  {
-   "title": "SK그룹 계열 SK시그넷 영광공장서 근로자 사망…중대재해 발생",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45ZkpzWEowdkdZZ05hZE9ZTEdBdVJ6Z0tBUGMzWWJnVTA5ekNWa3pwN0pqVHc4emVGNVRPX1hvUjJhRmN1OVBKeWptVFRvcmw5S0EweHdvXzE0aHVBWFk3MlhtMmo?oc=5",
-   "source": "https://www.ppss.kr/",
-   "published": "2026-12-18T23:12:48+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "새만금청, 폭염 대비 건설 현장 근로환경 점검 강화",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yUzZnOVFJMHhZWV8yRzZZaDlTRWhiVE15WXR5eGo3dVRJaWxQOGJlQm5uUk5HVFp6dUVONXFZZVgxUTc4anhZenc4X3lzSWtBVnRrM3ozeEFadkdwTUZKVXZJYkdhMW9oZ2RLWUR4bGw3YU5QdUZjSi1kQQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T23:02:39+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건",
-    "건설안전"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "안전보건공단, 외국인 안전리더 확대 · 활동 지원",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LaFNXcEZFQTRtQl95UjkxM2dRR0w2SzhVZlY2bkEwbnZGR2pKWW1xWGRKRG40M0x0NXd2MlkzRGlCdENhZVJ6THN0TDJESFI3VU5fbHBfbEwxbkRjQ0podm1SbDlUbmNJOG1IN193?oc=5",
-   "source": "투데이에너지",
-   "published": "2026-12-18T22:42:33+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "한국기술교육대, 산업안전정책 2기 최고경영자 과정 모집",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWZUdFWjk3UEtEWTFMbXpHbDRiQzBXeUlNckFrQ3dsR1hzR2FDMjNVa0h3cmoyZGd3R21WMld1endfbnJRblBPajNudlpXZHR6RENxd1l1Ty10V2hRZ1I0NDNoaWx0Y3NDS0NqT09YeVRCRlQ4QXdOekZSMA?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T22:33:34+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "법령·정책"
-   ],
-   "queries": [
-    "산업안전보건법",
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "\"위험은 더 잘 보이게, 안전은 더 가까이\" 노동부 장관 '작업장 안전디자인 도입현장' 방문",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNjAtejJWaGl5ZnFHV1dFd0hHc2UtN2JmaFl4X0VRMEoyRkhmUnpjZzFDLVJMRVRmcTdISWJBVk9hWW12UWFLd3FUdmV1WGJRUVVzMWFfdE9adVF4cGlQUGpSZmJmcHZTeENhV3Bjd2ZabkNaU3RtTTZpN01wR1RjbmNsVHdTSWtPazJN?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T22:27:56+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "\"산업재해 예방, 전문가가 현장 지킨다\"",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rdWw5WTVDUWJOVTZySlZqbU1PYUR3RTlucFlmb0NNZXdYY2xaelV3YTBPRjdzcWpNcEsxQXQ2aVJfOFVMWnphcnlHb0piZ1lQbXZTYWdXM3VYMkJNU25sbXNaVXptQQ?oc=5",
-   "source": "전북엔비전",
-   "published": "2026-12-18T21:25:04+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "산업재해"
-   ]
-  },
-  {
-   "title": "안전보건활동 우수 기업을 찾습니다",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFZYQjdHZVVhaXdmN3F4TlJYVDJPb2hUQmhwa0d4R2ZFOWltZ1QwNnMxNVMzODkyVGg3Mmgtd0VVOExKWUdqZXJNdVdLSUtXRDdiNG1Pb0NRdHFkRURST2dFdGxUOXZ5UWNQUnZESUtxMVNReUJianJnNm52eHlDRnJYaWtNVGdkMWx2MA?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T21:14:06+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "직업병 안심센터 1호 개소식",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNak5SdVhEbDByY2tDSFhDaU9Gck9LYWxlUjBwMEhjbWpNR2RpOTlxYWpPMVhMYktyWXBzaGlrV3VpU1lHOEhaZ2JBMWRXNWhBVFNsMkMzVjhGZE5ZdVdLbDdISnFza3U4Z1JNMjVsQVhKdFNZLTVZMkdjeUQ3TDVyS1VFNG5uVXlmYUV2Nw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T20:56:40+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "직업병 산업보건"
-   ]
-  },
-  {
-   "title": "정부청사관리본부·세종소방서 ‘밀폐공간 질식사고 대비 구조훈련’ 실시",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrQ25ORWwydGt5ME02VXA1SkxxZEZmNmdkQmY3dlZva3lKS0RuRk5qMThNN3RnOE1pN1hqWXk3dGIzVmJuMmVsaHc3MWdIaC0xT09JT3N0dUFnZHN0U3pnQ1FpRERwaGEtcDdXY0hhQmhlVm9QdFF0WVRmRQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T20:44:27+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "예방·교육"
-   ],
-   "queries": [
-    "질식 사고 밀폐공간"
-   ]
-  },
-  {
-   "title": "유해위험기계 제조업 안전연구개발 지원 및 위험성평가 적용 계획 안내합니다",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIZkFyMkliYVc5Slp6R2VOYkk2a2pUR08zN3VVNU5mZnFOTHJuVWJxVzg0OUhaZk9LLW9sTnFhS2xYbno2NWtfN0JBN1ZsZVlSalVmUlJnT19tekJRd29ya3l0azhkV0p3VWk0aWhWWnduWEFjbnp4ZThmRQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T20:34:22+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "위험성평가"
-   ]
-  },
-  {
-   "title": "동부지방산림청, 여름철 풀베기사업장 안전점검 실시",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11Y3ZWa05haWRRX2VGR3JwbTRXbnhyU1JyYmpqNXp6WGNubUpmemlOMUhLZ19BelVmTjdZZF9BYmNEQXNXOHRsVUwxRmNSX0VTcHlxcWxjQVlLUHVZaUFKTUxJYUktZ09OMHBmRjNLUWpQOWI5cWNSdTFLVQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T20:22:51+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "법령·정책"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "가톨릭관동대, 강원근로자건강센터 지역운영위원회 개최···근로자 건강 보호망 구축",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nMWJVOEk5aG1mTFhZVVlqdlNNbUhjaWFPT2xQR0xOMWlWY1d1d0oza0hZVHhSeW93LVVZcjM1MU5PQUhlWF9JRHFGWnVLLXhzWUNIcXJMd0NGbTlZQTV0RG9wRm9KNGFMV00wYmpXR0LSAXRBVV95cUxNUGQxTHJvbjJiRDZUVGF3TGFnTTdSVV9UTmNIMU5wLXIySUhqaExCY1FLNzlqeWEzaElERDg1ZlNEZzhCZURoNjY3ZHY3RGVrLVlvSER2TFZ1SENCQ2VSQU5uMW1tMU1CVXA3bjVJZ09RR1NycA?oc=5",
-   "source": "이뉴스투데이",
-   "published": "2026-12-18T19:47:18+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "환경부·고용노동부, 화학사고 예방을 위해 정유공장 대정비 기간 합동 안전점검",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41cTlBV2l5VFZKWVlDY25WaVR0VHViZmdUZkdHTGhLWk5vVW9yQ0laSVRCQlRUeU9hUlpZUlF0RXI3OE10b0JWdWtNY3FYMWlFUVFYLWY1dG1ZWGdpem9RMDRfSEFZY2tiLW1FN3Z4V1hBN1B6OFVYemlzRQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T19:29:12+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "법령·정책"
-   ],
-   "queries": [
-    "화학물질 누출"
-   ]
-  },
-  {
-   "title": "광주 학동 참사 현장서 지역 노사정 건설 산재 예방 손잡아",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrYzJJRGZUWENDMkotbmdtVTZyUThfX3pPRFphRjBZZmpxNlA1MnNJUUt4T0stcTVlbWhfY2liUUJ4TEI5V3BPeGU4bkUwRVVtcDdSUUZHSlpFaUZUcHZDbFJDa3BMY09ZTm56bzNR?oc=5",
-   "source": "참여와혁신",
-   "published": "2026-12-18T18:53:09+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "건설안전"
-   ],
-   "queries": [
-    "산업재해"
-   ]
-  },
-  {
-   "title": "자기규율 예방체계의 핵심 수단인 “위험성평가”를 쉽고 간편하게 그리고 참여 강조로 개편",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pUHd6WjljOTcxZlIxemJOTWJDd1pYVmthZEtJZ1F5ZnZfSXQ3WjA3WVNSUUNTNlNLUzlGYXR6eG9oQ29Gbk9Yd000OTJFRENaamtLSFRRVkR4aTVGekJLcmQ4bnoydkpleXV1cm9ueEo2a0ZKaVlFcFZkOA?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T18:50:07+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "위험성평가"
-   ]
-  },
-  {
-   "title": "우리 사업장 위험성평가, 이러닝으로 배웠어요",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8td1NEWUYxOGRRVzZIX3oxWFF3ZkVFREdLcW4zcVhZSlJlTFE5YkZSUkQ5N29XcUdkaXdDUU1mdDM1ZXFHWmlWSUlQVEJ1WVNzeE9lOFdXQVlBY09wLWFpNWRROEp1LXh3d1YtaTMzM1dORGhtRU8xYmRKaw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T18:45:20+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "위험성평가"
-   ]
-  },
-  {
-   "title": "조달청, 공공건설현장 폭염 대비 긴급 안전점검",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aaTRQX2RXTXJDRmtzcnhzVUw3ZHJUbVRPRFhSMGRJVWpMYzVVMDdQNzBJUVIyOXJabnNUdFdyM3RwQ1NjcDlhOUYtb1AxNWxoWlRnQlU5SndobWozYWhONE1GQ2tEcDY0UndfcG52OFJIQ3RoeENWRDlVZw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T18:41:32+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건",
-    "건설안전"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "같은 죽음은 왜 되풀이되는가 : 중대재해 감시 플랫폼 공개 시민포럼 후기",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LLTY0dVlaWk9BVjFTQmx0WkZRNmhfellXVkVWTWNhanFablg0ZHZ5T2N6X3FTcE1pdUdZamRrRER0RnB5UmlOY2FiOWNOUQ?oc=5",
-   "source": "캠페인즈",
-   "published": "2026-12-18T18:32:15+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "산재 사망사고",
-    "중대재해",
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "용인특례시 노사민정협의회, 일·가정 양립·산업재해 예방 성과 공유",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sQWFLclpwQWt2R1c2dWhtUjA5MW1zc0VsUkdTa1pmTW80YXlJMGxMZGg4R0N1c2U2dGJGdjhWa3g4MGRreUR3aktGbHhOd21MUkNCRUNDWmtYaHE4MzE1Xw?oc=5",
-   "source": "유교신문",
-   "published": "2026-12-18T18:14:43+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "산업재해"
-   ]
-  },
-  {
-   "title": "행복청, 중대재해처벌법 의무이행사항 점검회의 개최",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QSzZlVDl4dXB2djFvMFo2VjE1bDBjS3VUalFNZk1nelBnQ2ZVbEd3NURray02VWFkLXR4M3hDSVBJZWhFTDJaaE1XSXBtTks3dWVHbm56XzlaUFlHV3NRRTU2Z0drRFFmdTZzMy1wZ1JqVEo2bzQxTElCOA?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T18:12:36+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "세르비아의 한 무기 공장에서 또다시 화재가 발생했습니다.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVBkQWNQSUU3bjJMVUlKQXczeTRQdFpvV3A2NnhzTm4zdkVNQ0l2bEVyZ0ZLejhxOTdVMzhfSTd6Tm83ZUgzWGxDRTF5V1dmRzBjdnpXT18yZWF4X3Q4MUY4YWJvNVoydTJoMVd0RzBWVzkzWVhuQjBiVUlJQXFYbzJKelZIdmNBUV82dkhlVQ?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-18T18:12:21+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학"
-   ],
-   "queries": [
-    "폭발 화재 공장"
-   ]
-  },
-  {
-   "title": "고용노동부-우정사업본부, 안전문화 확산을 위해 손잡다!",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aeVJtZUl5YmZnWmFtU1kwLUdRellHRFFZTjFOcDRBbXRQQ2xLMlBDZXMwWkpuWVhrTlZWV014Ums5LWhwX2hiNG8wdWRvek9JcUdHUzNSNlpyR0JkUDNaSzZFdEwyOEFMOFBMZUFRR2xPMTVxb0tScWZuQQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T18:08:13+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "산업안전상생재단, 제2대 이사장에 권기섭 전 고용노동부 차관 선임",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvRUVJcXg2eDFESjZ1QUxBMV9CVUl4azdHV1VoTURkaVVpQkVsY3gtRmFsanhOcVk0b2x4Y1JRam1QZi0zVnBHdS1uMVdJMU1BVGlKT21UWDR1TTBwV1J4aUtfa1EzM1l1N2Uw0gFuQVVfeXFMTm5SSDlQRkVFdlNtQW8zbDdUNzExSndvSm5RSE50LWg1Nm00XzIxVk15TGswWk11c0NJVWxDcWdWWTZnbW5tMTJreGZnT3ZKM0dhYjJtTVdHazc5aXpsR04wYko5aEZOMnp3Sy0wLVE?oc=5",
-   "source": "파이낸셜투데이",
-   "published": "2026-12-18T18:00:07+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "안전보건공단, KOSHA 옴부즈만 성과 점검…제도개선 4건 모두 이행",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DV1Eydjc1dThBYl84eUZVNU1oZ2ZKYy1udjVLTWhrUXVSMS02bE1XWVdfSFotd3Z4M2pndGNwcnFkSXlEUTNIclpXdTVoUzNCZGVUT0dQc2pCQUpRT0prQmljZ0JzOGFpTWMzanY0czVkS0V2SkdiRHNSdw?oc=5",
-   "source": "비욘드포스트",
-   "published": "2026-12-18T17:49:32+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "껀터시는 면 단위 공무원들의 산업 안전 및 위생 관리 역량을 강화하고 있습니다.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa2NpMDdKb3NMWEJnbDJnUTg3d0JHN053ZFZpb011SEZNbWVRWnJqbktxRVZxaHFfS0R1SXotd0phS216SlJTVXdJc2tDdUtLM1Q4UEhCWVRJeVNQTmdFVmpCYVlqZUhYTXp3Y2hOb2NPR3I4djhVLWxtY3hEMzNnaUhnMHU2bFR5NUNxZFZjTzBFSmsyM3VLYXpoalE0YXAySTdibVItOEM?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-18T17:10:43+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "조달청, 건설현장 폭우·폭염 대비 집중점검",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ENnctV2pnMGhFTGNTWXVvVFBQT19Ld0dkWEZNTWdrYjBVbWlpWUZLY0Z3bFhSTnhkanM5cUYzWHpFSm9FZ3RQTmNtREV2NWktYkdpdWJaU2lOaUFoR3VrVzMya2VpMV94SFgtb1l0UFpUZ19tczJnNVoxWQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T17:04:31+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건",
-    "건설안전"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "국토부, 공공 발주청 불러 안전관리 점검…추락·끼임 예방대책 실효성 본다",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKS1h3Y25jSlNxYTZEaVhBMlFZaTEwWDNmSTlVS1BDSUVnNDFGdXdsOXhYY0FCSTRMYW1pRmdaZkpZSzFDX2hsVEhkX3RMdkM4aHpmVUZtODh3UXI0eHJwLVU3cVl1OUEtTmJGcmU5bw?oc=5",
-   "source": "세이프티퍼스트닷뉴스",
-   "published": "2026-12-18T17:00:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "예방·교육",
-    "법령·정책"
-   ],
-   "queries": [
-    "추락 사고 건설현장"
-   ]
-  },
-  {
-   "title": "(참고) 고용노동부 장관, 중대재해처벌법 적용 첫 번째 50인 미만 현장 찾아 수습 지시",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnFiaGFfc1RXTHdXR0xrU3pPQ25SRHA0RjBOaEpRTlFSZHJlazFiU2hRNEZ5a0l1d0dFcklnVlljXzlNV00xZzdQZXJqUFNEd0szVk1YNkpyNGZDUWtBcjVaNkkzbno5blowaWkwYmkzTXBkNm0wZldaR290d3pYTlFmNGQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:56:54+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "중부내륙고속도로서 쓰레기 줍던 60대 노동자, 후진 작업차에 치여 숨져",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EemdqUmUyY3BUSU1YNnBlM19xcFhabm9nZ183R1I4UXA0RklPNGhSSmFRZnVtbXoyT3FaYnkydjl6d1ZLbVRyYnlaYUVKRUg3X3VfYTVGZl9FV3N6VEJlcDNjRlM2V1Et?oc=5",
-   "source": "공감신문",
-   "published": "2026-12-18T16:55:58+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "산업안전보건법",
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "다시는 전지공장 화재사고 없도록 고용노동부, 전지업계 간담회 개최",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SaTFFLTZxdUg5N2JrdXBOVks0V0VRVVZPRmx4MUpZdmRqTkxjWkVCcXFFeDMxZUZjQ3U2elZNQk1Eb3NDeU1feTBEbk4zdUpGdEx0ZjdEaGcxNW9EWkNHT0JrTU8xbUJRMWM0YlpMeWtuNzg4ZTdYMUdRRQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:49:51+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학"
-   ],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "산림청 무주국유림관리소, 안전보건 캠페인 실시",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wMGVWWTZvRHNrNjl2d256RnY5S2lGWlEwd3paN2h0V250X2EtQlIyUF9yUVZTN3gxQm5GSTdBejRRbnBoem1kTjdndndwd3JUVkZyQ1plXzNIZTFyZG5HaWcwWlZNX051RnRKMHcyWGkwcWJKOER6ZlBiRQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:44:02+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "산업보건"
-   ],
-   "queries": [
-    "직업병 산업보건"
-   ]
-  },
-  {
-   "title": "국민·산업안전 위해물품, 관세청이 직접 조사 나선다",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkUm5YTmw5cnkxSDZSVWFJYmVfZ256U2VnOC1PcVltYkxySzFpMWpoaGhvMzZyNVA3aTlPelc4OXh1YndOdXpNSnlQZVg3T0lPZTdWNUZwWGxmeFB1c0ZYM1V5UUdxTDZVUzVkc0JhNk1jZ0syWTZsN3daZw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:41:33+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "소방청, 대형·복잡한 화학사고 대응 현장형 전문가 21명 양성",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxVnNzVjNYVWZLTWpxSEhLRGQ4Z05nRldvTDh0dE1pMHJ1RkV1M2oybWQ0d3BmQkI4UmhVTG5hWlo2QzJDUUJobEUzNU5NUFhHSVkxVFdZdmk3aEJ5ak1tRW5rcUJLLU43MXNfNXZqYVdZbHZYVmZaT0pOTQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:29:59+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "화학물질 누출"
-   ]
-  },
-  {
-   "title": "안전보건공단, 외부 감시로 청렴 혁신…제도개선 과제 100% 이행",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xSng4R1JHanJ0bmE2Y0xVRVhCSW1BOUF1cXB6N2dxOWJxRXpFQ2piSFVjMlRrZkFvVURsSW1UcFJ5VTlILVd1VVhyNVg5dmY0dTA0VXR0aFNHUVI3c25JeG9fVE9OaHRxYWZsdFF2UjNwdw?oc=5",
-   "source": "인더스트리뉴스",
-   "published": "2026-12-18T16:28:31+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "안전한 일터, 모두의 행복 7월은 「산업안전보건의 달」",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VbF9sN25JQ1JmRlNqRHpOaDJ6QzBtTGkyc044a0MyNjFibVRkQm1FMDFUYVkzLUxQVG1abEx6X21MR016STU1cjA3X0xFTFRJalBjZ09JQnFjMGQ0NXk2Z1V3M2xZYk5QanZlbXBmcHVBejZkME9zekdpOA?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:18:09+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "여름철 호우·폭염대비 철저한 사전교육으로 농작업 안전사고 및 온열질환 예방",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aekhGTFBDaDZyNEpGV3BZazdXdUlTZlBRWld3LXVKRTctMmtTeUNrQ0g1dXpFcFpuc2ZPVHRKRDg4b084V1dUa0RDWVBKTUhHUkxvS0RveDB4WFF5WmVTbjRPZmdiZUVTMjRLYjVLQnU2ODBDWm5ZLXlTOA?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:17:32+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "산업보건"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "경기지청, 지난해 10월 15일 식품제조업체에서 발생한 사망사고에 대하여 “대표이사”를 중대재해처벌법 위반 혐의로사건을 검찰에 송치",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DT2VnUGtReHdob0QtajlxWE01N2U2cG55enNBdVdocUxGQzYyWTduRkNSWVo3QjNiYXJRajNGY0U4OUlERnU3SHZ6YXZSYlpvODRPVTl4T1J6eDk1U2lTLXV0dHdETXdaS2Y0LVR2WHYwTFMxNHlqemdJbw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T16:17:25+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책"
-   ],
-   "queries": [
-    "중대재해처벌법"
-   ]
-  },
-  {
-   "title": "양주시, 고용노동부 산재예방 우수기관 선정",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02dFlidnZLOUpwRDdjMjZsbU1BTzJiZU5nTWhENjYySFExVTMxX0VHV0hUZXhaWWMzQ3hrOE1PbTY3Q0pQLXpXeVZiZmZTRElMUjRTU05JTGRwVGlVaXIzSWtyM3JCbXM3QXBmWNIBcEFVX3lxTE1LNFAwRDQ4aHRvV2tmckRna2tuRXpwRnBadHB2anlLN2tUSUJ3d2FRaDdrX1F1QUs2d29wMG9VdUNrY0I0bEljWm5adTFnNE4xcFZSdElEWkZJN3NBbkFGay00SUhfQjBuZDRjaXRuQ3k?oc=5",
-   "source": "내외뉴스통신",
-   "published": "2026-12-18T16:06:58+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산업재해"
-   ]
-  },
-  {
-   "title": "경기고용노동청, 산재예방 1년 성과 공유…레미콘협의체·AI 영상공모전 사례 발표",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wRE5yVDZ0SndNZ2d6YkFHUDZzNUJjdUljcG1TRzltOFVydThYX2hTZkZGMUIwMVlwSE5kOWU3N214c2RrME82VTMyV21vWGlFRzFvcG5LaGd1SHZYVXRiYTNveTg0MnU4ZGpIdkxoZw?oc=5",
-   "source": "세이프티퍼스트닷뉴스",
-   "published": "2026-12-18T16:06:00+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산업재해",
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "산업안전상생재단 이사장에 권기섭 전 고용노동부 차관",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CSGFwbmNyTGhJVElWWlBFaVVUQ20tX25IZE12cnVlR01OSzc4NnlfOC1yYUlEZXRNQTBrSmNMMllzb0VrZXRoRjZ1TS0zQ2RwZmRrejhNam03dw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-18T16:00:02+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "양주시, 고용노동부 주관 산재예방 우수기관 선정…현장 안전관리 성과 인정",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ODgtN191YWIxYlhZQkFUYWtHcTJqU3NkVWotcXExZFphallrSUVvNm1GenNaanFvcXVKVWJ1R3R6UGc1YVNyMWg1WHlRTE9EREJReVhR?oc=5",
-   "source": "뉴스21 통신",
-   "published": "2026-12-18T15:57:34+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산업재해"
-   ]
-  },
-  {
-   "title": "양주시, 고용노동부 산재 예방 지방정부 우수기관 선정",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xTlJkUWM3MDlJUF8zdlNoQ3pDRk55dmRUMnp5ZkhMTlJuS0xVSzdQUmxIbVZEMUMwczlLd1JwMmo5VWVuUTNwMXY4dkhaVHRQLU1XQWhyVVRmbDBMaDJjVdIBYEFVX3lxTE5xTlJkUWM3MDlJUF8zdlNoQ3pDRk55dmRUMnp5ZkhMTlJuS0xVSzdQUmxIbVZEMUMwczlLd1JwMmo5VWVuUTNwMXY4dkhaVHRQLU1XQWhyVVRmbDBMaDJjVQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-18T15:57:30+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산업재해"
-   ]
-  },
-  {
-   "title": "노동부, 삼전·하이닉스 등 반도체 5개사 안전투자 확대 요청",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wUlMwZWV2WDlfbDJRbW92YXBiU0piZkY0ekx4aENaQW9PZHBNMlhGd2hfZHJzWW9GV0p4OW1nYk9wN2t6T1RtbTROdk1abGEyenp6R0R0T2EyS2hfU1F6Z1p2Ni1iQTV6YWZjWkg4MNIBc0FVX3lxTE9wVXl1czlwMk04YllReWM4Z0E3SjhNOWZGRk1FV0FCT3BDSUYwWDNLd3owVjFJcEVBVGwxakpLdlFCZHE0TVR5SFdhdTdfUWdTNHJqUTBYMWhaZjJZdENxOVV0SjBBX3pMUnQ3aXpDM2ZuOEE?oc=5",
-   "source": "세이프타임즈",
-   "published": "2026-12-18T15:48:32+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "증거수사부터 취업상담까지…AI 노동행정",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52TGgwODZWQkp3cEh6aG9yenB5eXpBY1BGOTBOMWNjM1JvRVhwNV9MUXdsY2h2Ry1Ca3ZPUWpZMmtkejEzSFNiVERPQlpuVjdGV3BvdUhOT09NN3pQV2hkNXJQTFNZSnZENHZpdndn?oc=5",
-   "source": "아시아투데이",
-   "published": "2026-12-18T15:47:00+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "근로감독 산업안전"
-   ]
-  },
-  {
-   "title": "서부지방산림청, 폭염 대비 숲가꾸기 사업장 안전예방 관리 강화",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5laVozVDlTY3JQOVBHcW50X0hJN2M0ZzluWGtUeWtlVGh5TVgwd1VtNWtNWFZybVNNTEg4blhhWC13a3JjUnRzQU5qQlEzbVhFdDFmOHNQa3VzVVZnU2Rrc2tqZHJKSXJRcnRTSGxjeFpCeGdLVjUySk0zRQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T15:28:34+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "산업보건"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "안호영 의원, 산업안전보건지도사법 제정안 대표발의",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NcjhBcjF1TGktejV4YmFid0wwZEhwSS1oQXJLVDBwOXpNUnEzbGxNZ1hGZ216T2IzemVRRG94RjlrWThMMGVtWG51OUlneXpjQUpjeWpCay1lOGEtcmFtd1hwd3pKZDBHY1c0?oc=5",
-   "source": "일간투데이",
-   "published": "2026-12-18T15:25:55+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "노동부, 2명 숨진 평택 물류창고 특별감독 실시",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vbzlrMlJ0bERYVGxkTDFHRjBXZFJCSWt0amxZWXVPWUpkUzRMN29TRldhaFhmMnBvZGVDejVsbnNTYmJnUHlSbi05TGkxaExiTl9qWkZJTFREb09rZWhUanFhRFZ2MzBIOHU2MGZEbmo?oc=5",
-   "source": "안전신문",
-   "published": "2026-12-18T15:24:38+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해",
-    "법령·정책"
-   ],
-   "queries": [
-    "근로감독 산업안전"
-   ]
-  },
-  {
-   "title": "양주시, 산재예방 지방정부 우수기관 선정…안전관리 성과 인정",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iVzJFamV0c09LaldHU2NKUWNTOEJKWXhBUXhTMzNHNnA5aldUaXYxTVJPd2g5U3IzWXMwcFNZVDVGd0taSTNxcVFVTWxKeGtjN1lORDV6X0JkdmxFZDhkOTlOdEFQdFU?oc=5",
-   "source": "경기도정신문",
-   "published": "2026-12-18T15:19:30+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산업재해"
-   ]
-  },
-  {
-   "title": "평택 위험물 창고 선반 붕괴로 2명 사망…전면 작업 중지",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tRk1rRkI2Z3NkWjd6TXNGZnM3YzQ2YjdoQm9VZEVabFdVRXFKazdCa01PMnFIX0NnM29wYXpWRTMtM1BBT0sxRGhkQQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-18T15:17:15+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "“안전보건공단, 옴부즈만 직무활동 성과 냈다”",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52WG8tYjVBSGpldUdpSDBKQ252ZGJzNzBMU18teXg0ekJYcS1zZnNOUWMtS0lCRmRLR0VYM1d4aTV4NzVwUFd4Qk5MRlpGNE1PYklmU3NWUGhvTmg2d1dsNWZvRTlXdU5adldtM3VORmVzUQ?oc=5",
-   "source": "에너지데일리",
-   "published": "2026-12-18T15:04:59+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "양주시, 고용노동부 산재예방 지방정부 평가 우수기관 선정",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tVXVMOWVFN0ZnLU1qZU1ZdGtzS1lQS215aU5PTXdkTW5GRGctZzZVQl9FZ0dNMVBja3JXQVJMb2cyNlVYTUZ5eDdzMHcySkRqcWR5dEEtOUIxTHBiMUJJNDhTRU85QTRm?oc=5",
-   "source": "경인매일",
-   "published": "2026-12-18T15:03:50+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산업재해"
-   ]
-  },
-  {
-   "title": "[한승혁 칼럼] 2027 위험성평가 과태료, '참여'·'공유'가 가른다",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVFJRZ0o1RFozU1lCZDQ0ak1haGN1czZIeFgwR1JPRW5ydy0xMGxObk1BSFBVTnM0T2c4ejNvTzZjNTBSSDg1ZEIzbEpPc3RiaU9KY3dNdTlZMktqOG9udmJheDRCR0NNYUI0dlZHSDVyQmxyVHc?oc=5",
-   "source": "파이낸셜리뷰",
-   "published": "2026-12-18T14:54:23+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "위험성평가"
-   ]
-  },
-  {
-   "title": "김영훈 노동부 장관, 평택 물류창고 사고에 \"신속한 수습\" 강조",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xUVd5LXZhdHBxZEdXVHB5WGFOOVJ4QXZzOE1oY0FRTUswNktmNWhURVRHenB6Z0xZUjVPUGRUWTAzTEs1TFM3MGdUZ3pEYzRoSzdqOHR4czJreTlC?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-18T14:51:00+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "안전보건공단, 산업재해 예방사업 공정성 · 투명성 점검",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90YnVwN1Q1X2pxdTFCcDV3ck9WZ0pWd09OWW1hZ1QyeWxDUk1hZjZ4SmMzZ0l5MXIzNlotSDJXY252WHZuWDRHbVEySEY4MVNPVW1rTWVuSHRFQzdqWEhSNDNmTFROOElrWS13TWVB?oc=5",
-   "source": "투데이에너지",
-   "published": "2026-12-18T14:34:37+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "산업재해",
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "평택 위험물 창고 사고 매몰자 2명 사망…경기남부청 본격 수사",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vNEltSExxYVNSMEhyTW5sMVlNb3doOXBEX0NtS28zWFNhNFd1blBzZlZKWTgzczl0RG1tQVNScVk5UDIxOGd1clhJZ1ZuZFJSN05iZlVreGdVQXpoOHltQk5zYVhXQklLYUdkVk9oNzhCX2fSAXdBVV95cUxPVG42Rl84aWl3Rzkyd3VRSEgzVi10WWtmYmx5ZEs5WU5qTVk0Tm50bHJOS1Z5bmFSN19GQnlYc0ROTklsWEpQMVA2bGUyZFBING14cFhvN0pocmVmdzFqZzVubnJmb1hJa3czR0hsTFRBZnJneTdsTQ?oc=5",
-   "source": "스트레이트뉴스",
-   "published": "2026-12-18T14:21:36+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "평택시, 위험물 보관창고 선반 붕괴사고 재대본 가동...2차 피해 방지 총력",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82NG9FNk1LaGYydXpPek9nRldYb0tac3FpSDFDcGFtM0dTdTAydDBWOFVoNGh5ak9uZjg1emhNb01XUER2c2Nnd1pRbTMwYWRoMDVabVl4ZGfSAWhBVV95cUxOMnNrc1hpandfOUNXYVBfYTRLU2ZxUVFZUXZ6TWRUakVUTjdULWQySWttaVBjQWJxU1ZQb213MEdRSVZQS3NzenBuRDZoLW15aWNUbEd6V2EyVnhEaTNnVURRM2ZEVXpQeg?oc=5",
-   "source": "매일안전신문",
-   "published": "2026-12-18T14:15:47+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "화학물질 누출"
-   ]
-  },
-  {
-   "title": "삼성·SK 반도체 안전 강화했나? … 위반 338건 개선 '미지수'",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VDZ6NW85YnNpU0hMbG5nYWFoWkkzQnVieTVjSzhGRWprREc2YTNVQ0Y5X21FVUpiMWt2aHdueVE1cDRxZHBoblRqR2FoTTJIU0d2bGlqTmIwdDM2R2YwRExfUmdobzZRbE8ycF9QZ9IBc0FVX3lxTE03RksteWlubXBpOWx0cnZZVktPc2YzWEFKN2tMbFNTVUowcGFJZFBRVG42eUZaWG9iOEhZSG95U29SVWJoYTRrT3AxeXVSYmZvNk9mOU1acU9vZm40UmgzcnZCdE42b0lteWR1U3RBOFh2d3c?oc=5",
-   "source": "세이프타임즈",
-   "published": "2026-12-18T14:08:29+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "⑪ 1996년, 국내 공정안전관리(PSM) 제도가 도입되다",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZEhNaW5pWXk5M1RHNUM0YjNfSjRRaDBucjBfYXdTRjlsbnhTUW50bG42d1c1RjlTOHpQYm5GN09KSnJFdENiTllwX3JvUS1NOF9TM2dnZHl2NWpmMG1uZlhiYnFHOW8?oc=5",
-   "source": "안전저널",
-   "published": "2026-12-18T14:02:09+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "산업안전보건법"
-   ]
-  },
-  {
-   "title": "동부지방산림청장, 야외작업 하루체험 실시",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbzdHR0Q3OWU0bGhFY0VmTXo4YjMxWkNnSDg3cWFFV1BoS3VrYUdNbXFFanhIMzR6elQ1bVY5dG9zVkFXOTN3M1hibm5HVDRITWF3N3pNUkx3VFMxcGY2WENiY25fYm9PNnI0R0w4aEY0dW9ZQnY3MktjQQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T14:01:39+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "석 달 못 채우면 임금 10% 삭감?…학교서 노동교육 받은 청년·구직자 5명 중 1명",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pLTZwN3dBS1RuSGMzbDc0SUZpU0hNRGZQQkNZbEp1cGxjN3k4ODV5VHZZbHN6ZzZ3LUw2djBGS2R6SjdJMzZZRnFPMmpuZVROZTZEcDZR?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-18T14:00:00+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "근로감독 산업안전"
-   ]
-  },
-  {
-   "title": "11월 9일 ‘제31회 현장점검의 날’ 불시감독 앞둔 마지막 계도의 시간",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmk0MVAxbG1HY0VBY0ZGT1hIb2xKZEhmOGtqbGJUdFhScDVic3pfR0NMbXFZZmpKcVg1WWx6VkNPYW1BeEVsenk1Qk96bmdmWW5IZUNUVDRJWkJHVlJhTjdDNnB2Y3gwUGhGWTFreHZybTZoelFOUFRBU3RjanpFM3pmcnU?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T13:55:44+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책"
-   ],
-   "queries": [
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "안전보건공단, 옴부즈만 제도개선 과제 모두 이행",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DdWw0TEdPQzVhMzkybWxfdGlXSTJ3eDR2Y0JpNHJUOWJtck9fdlFSTDN1TE1qVEk3dDI3TWJLekdLZEU1T3VBejNkLTI3MXF4RUY3dF9vSnpPZkt3ZmtCMFpEYVBwY2RtcEFvNHppSktsQQ?oc=5",
-   "source": "에너지신문",
-   "published": "2026-12-18T13:44:03+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "반도체 호조로 사고 위험 증가…정부, 안전관리 강화 주문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGSVdkQ3lNRThxTTllTmpxc3hPRU9XNHI3OGk5eVZ5LXBuUF9aNldYek5JbnBORDdiLTZxX01PTDh4Z3VTcFhYTmRDZVJ3UXRFNU45ekIyOUl5a21ZMGFMSjVQYnpkNmM?oc=5",
-   "source": "안전저널",
-   "published": "2026-12-18T13:40:59+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건",
-    "화학물질 누출"
-   ]
-  },
-  {
-   "title": "경상국립대 앵커사업단 '경남 산업현장 안전관리' 지산학연 포럼 개최..소규모 사업장 위험성평가 지원 건의 모아",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoS29UR1FwaDRxZzRYcVd3d21KdEloT1dBUFVCaVZsVzFna2IxVmlienFhRWNxcUZpVU1RajZOTmxIWUJUcWZVdlpvcjlKdjZKMFpSeUllNEFJVy01MXVOa3hwS2xEb1lhcHdqag?oc=5",
-   "source": "베리타스알파",
-   "published": "2026-12-18T13:39:13+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육"
-   ],
-   "queries": [
-    "위험성평가"
-   ]
-  },
-  {
-   "title": "고용노동부, 촘촘한 노동권 보호를 위해 주얼리 업체 노동환경 개선에 나선다",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8taFh2MUVjbTdDWkRFQWhZZEE0dnB0UXBlTHhFM0VCNXM3ejVodHpOMExULUNoQ1hNOFV5c2p5OFFxcnU1U245Y2lxS3JDeGRMbUx5NFgyWFpsUTlIWE5qTXlLSzJzYm1RYUQyVDM2VnlTV2hmYm9xeVlacw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T13:30:45+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "근로감독 산업안전"
-   ]
-  },
-  {
-   "title": "안호영 의원, 산업안전·보건지도사 독립법 발의…산재 예방 전문인력 역할 강화",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6MUZ5OFdKVmwwV0REbVF3RFBxbUJHT3Q5U05yUGtoQ3c0SDI1dF9JTTNIUFN5NDlFeVpOVkVRVHJNeGN5TklfdlBxQ3VCdzYycl9RUlZnbXZEeEhkRDFCVVo0QnpydlFUWnU4cU5RV3R1S3BlNnpqbFFuR0hlZw?oc=5",
-   "source": "더파워",
-   "published": "2026-12-18T13:22:14+09:00",
-   "category": "예방·교육",
-   "tags": [
-    "예방·교육",
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "산업재해"
-   ]
-  },
-  {
-   "title": "한수원, 한국산업안전보건공단과 안전문화 맞손",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SQlk3a01zeTY1WXRSVWZDWjVYQUZjTDB5R0tuaGFpZlBfZDhfLUNVSHowdzVpWEF5cHlPcS1YZ0lrLUJ1QUJHZVNaQ25tajZmTFJORE9sWlZiT2ZFYzZ6T2VqZzc1NHJ4bGhEZzlSbEVDQV9qYTgzVmNPMndXUlE?oc=5",
-   "source": "황성신문",
-   "published": "2026-12-18T13:22:00+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "안전보건공단"
-   ]
-  },
-  {
-   "title": "산림청, 폭염 대비 국립새만금수목원 조성사업장 안전점검",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6eGVmV2tGazlEa2RzWGZCem5tQjdGZnN4cGxReHNDeGdfYmRDOUM4VHNiVzFYcmdBVExObFIyNU5UeDlBaFJOY3pUYVJ4YUhZRXpSX0FlWUtnWEhmQUpDbEl2emFycV9RS2RPME1EckdQb3liaFYxZWJ6VQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T13:19:49+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "464억원 쏟고 AI 투입한다… 부산항만공사, 중대재해 제로 쐐기",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nRGstLXM1T2ctbTVlVjBTSEdCdVpLWUlYTDY2TF9mU3h1VnpROWRuR2JtcEdWZjBCNEdwUXc4NzVfX2kyYm1fcnlhWTVjMmljR1diaHhmOWdHQVA1U2FGOQ?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-18T13:16:48+09:00",
-   "category": "건설안전",
-   "tags": [
-    "건설안전"
-   ],
-   "queries": [
-    "중대재해"
-   ]
-  },
-  {
-   "title": "경남 산재 사고사망 3년 연속 증가…경상국립대, 소규모 사업장 안전 건의 정리",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5INF9nTktpRnhrQ0x1am4zSk9Db252djlsNWNQSHE4VERZSmpJYWVVM0REUER2UWRidnIyZnJHbzh3akd5M3hRM1l3?oc=5",
-   "source": "미디어투데이",
-   "published": "2026-12-18T13:16:00+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "고용노동부 안전보건",
-    "산재 사망사고"
-   ]
-  },
-  {
-   "title": "조달청, 건설현장 폭염 대비 현장 긴급점검",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PM1VSQ0NoQnZ2VXVydm9qR3BWc3paQ0I0ajByWGUwX0toUGxQUEYyazRleERJVzdVNDkwVXhmRXBkeGVqOWU0aUpTay1ZeThnYi1KZ2FwUGNOWExJS3lmNDk3WUsySFRhbzdoWFRRYld3X19aUUVGbktSYw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T13:12:42+09:00",
-   "category": "법령·정책",
-   "tags": [
-    "법령·정책",
-    "산업보건",
-    "건설안전"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "노사와 지역사회가 함께 만드는 안전문화",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zMlhXUU03dGVXdDl0MjdDWFVZQlZNdFVfNUhTREFnSk5nZkEwakxxeEFuQS1ybTM1ZDF4dmlWOE0zb2VzdS1BZUlZOHAzcHBlaG43NW5NSlhQVFhXSFFrS1UwZmE5MkF0U0FtS1Y2UFNDWS0tQ3hCXw?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T13:10:25+09:00",
-   "category": "일반",
-   "tags": [],
-   "queries": [
-    "고용노동부 안전보건"
-   ]
-  },
-  {
-   "title": "화학물질 누출, 경계는 담장이 아니다…화관법이 정한 점검과 신고",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FRGhaMVdtMjZ3OFUwOWZZZng1ZnJjbF85WjdjdU9JSU9VVnpMSU9Cc0VaZXZDU2lrb2k5eldlRVVHVktNazROQXhpSnBiY1BXWFlOSWhPVHBzdmNYOEltTnFpSmpFbjBwRjMzR1dZOA?oc=5",
-   "source": "세이프티퍼스트닷뉴스",
-   "published": "2026-12-18T13:00:00+09:00",
-   "category": "화재·폭발·화학",
-   "tags": [
-    "화재·폭발·화학",
-    "법령·정책"
-   ],
-   "queries": [
-    "화학물질 누출"
-   ]
-  },
-  {
-   "title": "근로복지공단, 폭염 대비 현장안전경영 \"국민 안전이 최우선 가치\"",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNNktnNG04ejcwcEhtZlJBdFVnWGh0dVJlU0hydjJuSjl1UFREdmMtYXZfN0NXNG8xbTM0MFFjVTJSZkhyQjg3a0I0YmI5NVJ5VE9mRWpCNWxEekc2ZndtWDc0bUJwVXRTQ0pfcXJiR0ZZTTl6SUlOTHQ2UQ?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-18T12:58:03+09:00",
-   "category": "산업보건",
-   "tags": [
-    "산업보건"
-   ],
-   "queries": [
-    "폭염 근로자 온열질환"
-   ]
-  },
-  {
-   "title": "평택시, 위험물창고 붕괴에 재대본 가동…수습 총력",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qTXdOX21YbUhhN1FJUlhlbXhCNmloczhMdlVmZTZvUDBKTXpGQU5xVFZfMU1ZcnY2NEJDaF9HbW9QN3RCSkRuMUczTQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-18T12:56:03+09:00",
-   "category": "사고·재해",
-   "tags": [
-    "사고·재해"
-   ],
-   "queries": [
-    "화학물질 누출"
    ]
   }
  ]
